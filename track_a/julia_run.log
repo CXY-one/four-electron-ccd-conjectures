@@ -1,0 +1,12 @@
+case=2 finite_nonsingular=8 distinct_certified=8 real_certified=2 nonreal_certified=6
+rational_groebner_length=10 degrees=[2, 2, 2, 2, 2, 2, 2, 3, 3, 3]
+Nemo exact degree=8 discriminant_sign=-1 gcd(det,f)=gcd(chart,f)=1
+case=4 finite_nonsingular=8 distinct_certified=8 real_certified=4 nonreal_certified=4
+rational_groebner_length=10 degrees=[2, 2, 2, 2, 2, 2, 2, 3, 3, 3]
+Nemo exact degree=8 discriminant_sign=1 gcd(det,f)=gcd(chart,f)=1
+case=6 finite_nonsingular=8 distinct_certified=8 real_certified=6 nonreal_certified=2
+rational_groebner_length=10 degrees=[2, 2, 2, 2, 2, 2, 2, 3, 3, 3]
+Nemo exact degree=8 discriminant_sign=-1 gcd(det,f)=gcd(chart,f)=1
+case=8 finite_nonsingular=8 distinct_certified=8 real_certified=8 nonreal_certified=0
+rational_groebner_length=10 degrees=[2, 2, 2, 2, 2, 2, 2, 3, 3, 3]
+Nemo exact degree=8 discriminant_sign=1 gcd(det,f)=gcd(chart,f)=1

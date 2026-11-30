@@ -1,0 +1,10 @@
+graph=(3,10) variables=142 characteristic=0 max_degree=3
+G degree=1 initial_monomials=0 new_minimal=0 nonsquarefree_minimal=0
+T degree=1 initial_monomials=0 new_minimal=0 nonsquarefree_minimal=0
+degree=1 symmetric_difference=0 seconds=0.000
+G degree=2 initial_monomials=3136 new_minimal=3136 nonsquarefree_minimal=0
+T degree=2 initial_monomials=3136 new_minimal=3136 nonsquarefree_minimal=0
+degree=2 symmetric_difference=102 seconds=0.094
+G degree=3 initial_monomials=304934 new_minimal=1028 nonsquarefree_minimal=0
+T degree=3 initial_monomials=304934 new_minimal=1022 nonsquarefree_minimal=0
+degree=3 symmetric_difference=5474 seconds=4.016

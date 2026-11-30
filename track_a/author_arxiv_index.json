@@ -1,0 +1,149 @@
+[
+  {
+    "query": "ti:\"coupled cluster\" AND (au:faulstich OR au:sverrisdottir OR au:borovik OR au:feigin)",
+    "entries": [
+      [
+        "2601.16646v3",
+        "Algebraic Geometry for Spin-Adapted Coupled Cluster Theory"
+      ],
+      [
+        "2310.15474v2",
+        "Coupled Cluster Degree of the Grassmannian"
+      ],
+      [
+        "2405.12238v2",
+        "Exploring Ground and Excited States via Single Reference Coupled-Cluster Theory and Algebraic Geometry"
+      ],
+      [
+        "2401.07383v1",
+        "Recent mathematical advances in coupled cluster theory"
+      ],
+      [
+        "2403.16381v1",
+        "Augmented Lagrangian method for coupled-cluster"
+      ],
+      [
+        "2306.13299v1",
+        "Homotopy continuation methods for coupled-cluster theory in quantum chemistry"
+      ],
+      [
+        "2608.06669v1",
+        "A robust and efficient solver for coupled cluster equations"
+      ],
+      [
+        "2602.16580v2",
+        "On the Coupled Cluster Doubles Truncation Variety of Four Electrons"
+      ],
+      [
+        "2602.15129v2",
+        "A CPD-enabled low-scaling environment solver in a coupled cluster based static quantum embedding theory"
+      ],
+      [
+        "2404.09078v2",
+        "A static quantum embedding scheme based on coupled cluster theory"
+      ],
+      [
+        "2301.11393v1",
+        "The $S$-diagnostic -- an a posteriori error assessment for single-reference coupled-cluster methods"
+      ],
+      [
+        "2609.32884v2",
+        "Reduced scaling implementation of the coupled cluster-based static embedding method, MPCC with density fitting"
+      ],
+      [
+        "2602.12330v1",
+        "Consistent inclusion of triple substitutions within a coupled cluster based static quantum embedding theory"
+      ]
+    ]
+  },
+  {
+    "query": "(ti:\"coupled cluster\" OR ti:\"coupled-cluster\") AND (au:csirik OR au:laestadius OR au:hassan)",
+    "entries": [
+      [
+        "2303.15106v1",
+        "Coupled-Cluster Theory Revisited. Part II: Analysis of the single-reference Coupled-Cluster equations"
+      ],
+      [
+        "2301.11393v1",
+        "The $S$-diagnostic -- an a posteriori error assessment for single-reference coupled-cluster methods"
+      ],
+      [
+        "2311.00637v3",
+        "Analysis of the Single Reference Coupled Cluster Method for Electronic Structure Calculations: The Discrete Coupled Cluster Equations"
+      ],
+      [
+        "2306.13299v1",
+        "Homotopy continuation methods for coupled-cluster theory in quantum chemistry"
+      ],
+      [
+        "2609.36266v2",
+        "Quantifying Teleportation Overhead in Distributed Unitary Coupled-Cluster Ansätze"
+      ]
+    ]
+  },
+  {
+    "query": "(ti:\"coupled cluster\" OR ti:\"coupled-cluster\") AND (au:kowalski OR au:piecuch)",
+    "entries": [
+      [
+        "2306.09638v2",
+        "Converging High-Level Coupled-Cluster Energetics via Adaptive Selection of Excitation Manifolds Driven by Moment Expansions"
+      ],
+      [
+        "2412.10688v2",
+        "Double Ionization Potential Equation-of-Motion Coupled-Cluster Approach with Full Inclusion of 4-Hole-2-Particle Excitations and Three-Body Clusters"
+      ],
+      [
+        "2506.16320v2",
+        "Extension of the CC($P$;$Q$) Formalism to the Electron Attachment and Ionization Potential Equation-of-Motion Coupled-Cluster Frameworks"
+      ],
+      [
+        "2605.20556v2",
+        "Double Electron Attachment and Double Ionization Potential Equation-of-Motion Coupled-Cluster Approaches with Full and Active-Space Treatments of 4-Particle-2-Hole and 4-Hole-2-Particle Excitations and Three-Body Clusters"
+      ],
+      [
+        "2509.14779v1",
+        "Reduced-Cost Four-Component Relativistic Double Ionization Potential Equation-of-Motion Coupled-Cluster Approaches with 4-Hole--2-Particle Excitations and Three-Body Clusters"
+      ],
+      [
+        "2409.06858v1",
+        "Quantum Electrodynamics Coupled-Cluster Theory: Exploring Photon-Induced Electron Correlations"
+      ],
+      [
+        "2602.13605v1",
+        "Single-reference coupled-cluster theory based on the multi-purpose cluster operator"
+      ],
+      [
+        "2305.09911v1",
+        "Impact of high-rank excitations on accuracy of the unitary coupled cluster downfolding formalism"
+      ],
+      [
+        "2507.01199v3",
+        "Coupled Cluster Downfolding Theory in Simulations of Chemical Systems on Quantum Hardware"
+      ],
+      [
+        "2303.00087v1",
+        "Coupled cluster downfolding techniques: a review of existing applications in classical and quantum computing for chemical systems"
+      ],
+      [
+        "2406.00989v3",
+        "Exploring the exact limits of the real-time equation-of-motion coupled cluster cumulant Green's functions"
+      ],
+      [
+        "2301.04249v1",
+        "Real-time Equation-of-Motion Coupled-Cluster Cumulant Green's Function Method: Heterogeneous Parallel Implementation Based on the Tensor Algebra for Many-body Methods Infrastructure"
+      ],
+      [
+        "2411.07325v1",
+        "Density Matrix Renormalization Group Approach Based on the Coupled-Cluster Downfolded Hamiltonians"
+      ],
+      [
+        "2310.17172v2",
+        "Integrating Subsystem Embedding Subalgebras and Coupled Cluster Green's Function: A Theoretical Foundation for Quantum Embedding in Excitation Manifold"
+      ]
+    ]
+  },
+  {
+    "query": "(ti:\"coupled cluster\" OR ti:\"coupled-cluster\") AND (abs:\"real solutions\" OR abs:\"real roots\")",
+    "entries": []
+  }
+]

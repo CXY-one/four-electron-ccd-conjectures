@@ -1,0 +1,73 @@
+[twelve-orbits]
+orbit count 94 negative margins [] zeros [{'id': 17, 'rank': 14, 'orbit_dimension': 42, 'margin': 0}]
+
+[twelve-parameters]
+276 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 7] {14: {'flat_rank': 14, 'tangent_wedge_minor_size': 28, 'tangent_wedge_minor_det': '1'}, 17: {'flat_rank': 14, 'tangent_wedge_minor_size': 28, 'tangent_wedge_minor_det': '-1'}}
+
+[twelve-normality]
+0 35 35
+
+[pair-roots]
+pCCD_4 degree 8 real 4 sturm(-inf) [1, -1, 1, -1, 1, -1, -1, -1, 1] sturm(+inf) [1, 1, 1, 1, 1, 1, -1, 1, 1]
+pCCD_6 degree 8 real 6 sturm(-inf) [1, -1, 1, -1, 1, -1, 1, 1, -1] sturm(+inf) [1, 1, 1, 1, 1, 1, 1, -1, -1]
+pCCD_2 degree 8 real 2 sturm(-inf) [1, -1, 1, -1, -1, 1, 1, -1, -1] sturm(+inf) [1, 1, 1, 1, -1, -1, 1, 1, -1]
+pCCD_8 degree 8 real 8 sturm(-inf) [1, -1, 1, -1, 1, -1, 1, -1, 1] sturm(+inf) [1, 1, 1, 1, 1, 1, 1, 1, 1]
+CCS_symmetric_9 degree 9 real 9 sturm(-inf) [-1, 1, -1, 1, -1, 1, -1, 1, -1, 1] sturm(+inf) [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+[pair-fold]
+one simple parameter discriminant root in (631/86, 1240/169) degree 16 real roots before/at/after: (2, 3, 4) Jacobian fold checks passed
+
+[pair-certified]
+case=2 finite_nonsingular=8 distinct_certified=8 real_certified=2 nonreal_certified=6
+rational_groebner_length=10 degrees=[2, 2, 2, 2, 2, 2, 2, 3, 3, 3]
+Nemo exact degree=8 discriminant_sign=-1 gcd(det,f)=gcd(chart,f)=1
+case=4 finite_nonsingular=8 distinct_certified=8 real_certified=4 nonreal_certified=4
+rational_groebner_length=10 degrees=[2, 2, 2, 2, 2, 2, 2, 3, 3, 3]
+Nemo exact degree=8 discriminant_sign=1 gcd(det,f)=gcd(chart,f)=1
+case=6 finite_nonsingular=8 distinct_certified=8 real_certified=6 nonreal_certified=2
+rational_groebner_length=10 degrees=[2, 2, 2, 2, 2, 2, 2, 3, 3, 3]
+Nemo exact degree=8 discriminant_sign=-1 gcd(det,f)=gcd(chart,f)=1
+case=8 finite_nonsingular=8 distinct_certified=8 real_certified=8 nonreal_certified=0
+rational_groebner_length=10 degrees=[2, 2, 2, 2, 2, 2, 2, 3, 3, 3]
+Nemo exact degree=8 discriminant_sign=1 gcd(det,f)=gcd(chart,f)=1
+
+[graph-slices]
+kind=quadrics count=4 source_dim=4 quadrics=2 degrees=[1, 2, 4, 4, 4] sum=15
+kind=quadrics count=5 source_dim=5 quadrics=3 degrees=[1, 2, 4, 8, 8, 8] sum=31
+kind=pccd count=2 source_dim=4 quadrics=1 degrees=[1, 2, 2, 2, 2] sum=9
+kind=pccd count=3 source_dim=6 quadrics=3 degrees=[1, 2, 4, 8, 8, 8, 8] sum=39
+kind=pccd count=4 source_dim=8 quadrics=6 degrees=[1, 2, 4, 8, 16, 30, 38, 38, 38] sum=175
+
+[example13-32003]
+field=Prime field of characteristic 32003 toric=false elapsed_seconds=4.9163658 heads=132 by_degree=[2 => 106, 3 => 21, 4 => 5] squarefree=true
+field=Prime field of characteristic 32003 toric=true elapsed_seconds=0.1806303 heads=132 by_degree=[2 => 106, 3 => 21, 4 => 5] squarefree=true
+initial_ideals_equal=true
+
+[example13-0]
+field=Rational field toric=false elapsed_seconds=7.6089054 heads=132 by_degree=[2 => 106, 3 => 21, 4 => 5] squarefree=true
+field=Rational field toric=true elapsed_seconds=0.6879674 heads=132 by_degree=[2 => 106, 3 => 21, 4 => 5] squarefree=true
+initial_ideals_equal=true
+
+[graded310-32003]
+graph=(3,10) variables=142 characteristic=32003 max_degree=3
+G degree=1 initial_monomials=0 new_minimal=0 nonsquarefree_minimal=0
+T degree=1 initial_monomials=0 new_minimal=0 nonsquarefree_minimal=0
+degree=1 symmetric_difference=0 seconds=0.000
+G degree=2 initial_monomials=3136 new_minimal=3136 nonsquarefree_minimal=0
+T degree=2 initial_monomials=3136 new_minimal=3136 nonsquarefree_minimal=0
+degree=2 symmetric_difference=102 seconds=0.093
+G degree=3 initial_monomials=304934 new_minimal=1028 nonsquarefree_minimal=0
+T degree=3 initial_monomials=304934 new_minimal=1022 nonsquarefree_minimal=0
+degree=3 symmetric_difference=5474 seconds=4.282
+
+[graded310-0]
+graph=(3,10) variables=142 characteristic=0 max_degree=3
+G degree=1 initial_monomials=0 new_minimal=0 nonsquarefree_minimal=0
+T degree=1 initial_monomials=0 new_minimal=0 nonsquarefree_minimal=0
+degree=1 symmetric_difference=0 seconds=0.000
+G degree=2 initial_monomials=3136 new_minimal=3136 nonsquarefree_minimal=0
+T degree=2 initial_monomials=3136 new_minimal=3136 nonsquarefree_minimal=0
+degree=2 symmetric_difference=102 seconds=0.078
+G degree=3 initial_monomials=304934 new_minimal=1028 nonsquarefree_minimal=0
+T degree=3 initial_monomials=304934 new_minimal=1022 nonsquarefree_minimal=0
+degree=3 symmetric_difference=5474 seconds=4.062

@@ -1,0 +1,13 @@
+ℹ [1844/1845] Replayed PhysicalRoots
+info: cc_algebra/lean\.\.\.\PhysicalRoots.lean:176:0: 'PhysicalCCD.exactlyTwoReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1845/1845] Built PhysicalCCD
+info: .\.\.\.\PhysicalCCD.lean:402:0: 'PhysicalCCD.physical_homogeneous_boundary_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\PhysicalCCD.lean:461:0: 'PhysicalCCD.excite_cubed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\PhysicalCCD.lean:462:0: 'PhysicalCCD.ket_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\PhysicalCCD.lean:463:0: 'PhysicalCCD.hamiltonian_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\PhysicalCCD.lean:464:0: 'PhysicalCCD.original_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\PhysicalCCD.lean:465:0: 'PhysicalCCD.projected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\PhysicalCCD.lean:466:0: 'PhysicalCCD.original_solution_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\PhysicalCCD.lean:467:0: 'PhysicalCCD.tangent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\PhysicalCCD.lean:468:0: 'PhysicalCCD.physical_two_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

@@ -1,0 +1,13 @@
+name = "cc_algebra"
+version = "0.1.0"
+defaultTargets = ["CCAlgebra"]
+leanOptions = { warningAsError = true }
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "CCAlgebra"
+roots = ["CCAlgebra", "PhysicalPolynomial", "PhysicalRoots", "PhysicalCCD", "RealPolynomial", "RealRoots", "RealWitnessAlgebra", "RealBoundary", "RealWitness", "OrbitRanks", "OrbitBridge", "CCDDegrees", "CCDSlice", "CCDIncidence", "FoldParameter", "NilpotentTwelveBasic", "NilpotentTwelveRanks", "NilpotentTwelveBlock1", "NilpotentTwelveBlock2", "NilpotentTwelveBlock3", "NilpotentTwelveBlock4", "NilpotentTwelveBlock5", "NilpotentTwelveBlock6", "NilpotentTwelve", "N12Cartan"]

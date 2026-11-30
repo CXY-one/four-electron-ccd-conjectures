@@ -1,0 +1,5 @@
+kind=quadrics count=4 source_dim=4 quadrics=2 degrees=[1, 2, 4, 4, 4] sum=15
+kind=quadrics count=5 source_dim=5 quadrics=3 degrees=[1, 2, 4, 8, 8, 8] sum=31
+kind=pccd count=2 source_dim=4 quadrics=1 degrees=[1, 2, 2, 2, 2] sum=9
+kind=pccd count=3 source_dim=6 quadrics=3 degrees=[1, 2, 4, 8, 8, 8, 8] sum=39
+kind=pccd count=4 source_dim=8 quadrics=6 degrees=[1, 2, 4, 8, 16, 30, 38, 38, 38] sum=175

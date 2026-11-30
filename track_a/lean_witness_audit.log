@@ -1,0 +1,11 @@
+ℹ [1542/1543] Replayed RealRoots
+info: cc_algebra/lean\.\.\.\RealRoots.lean:97:0: 'RealWitness.nineRealRoots_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: cc_algebra/lean\.\.\.\RealRoots.lean:98:0: 'RealWitness.nineRealRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1543/1543] Built RealWitness
+info: .\.\.\.\RealWitness.lean:121:0: 'RealWitness.twiceH_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\RealWitness.lean:122:0: 'RealWitness.matrix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\RealWitness.lean:123:0: 'RealWitness.projected_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\RealWitness.lean:124:0: 'RealWitness.tangent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\RealWitness.lean:125:0: 'RealWitness.jacobian_kernel_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\RealWitness.lean:126:0: 'RealWitness.symmetric_all_real_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

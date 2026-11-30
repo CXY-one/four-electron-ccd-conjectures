@@ -1,0 +1,52 @@
+[
+  {
+    "trivector": "",
+    "flattening_rank": 0,
+    "affine_orbit_dimension": 0
+  },
+  {
+    "trivector": "123",
+    "flattening_rank": 6,
+    "affine_orbit_dimension": 13
+  },
+  {
+    "trivector": "123 145",
+    "flattening_rank": 10,
+    "affine_orbit_dimension": 20
+  },
+  {
+    "trivector": "124 135 236",
+    "flattening_rank": 12,
+    "affine_orbit_dimension": 25
+  },
+  {
+    "trivector": "123 456",
+    "flattening_rank": 12,
+    "affine_orbit_dimension": 26
+  },
+  {
+    "trivector": "123 145 167",
+    "flattening_rank": 15,
+    "affine_orbit_dimension": 21
+  },
+  {
+    "trivector": "125 136 147 234",
+    "flattening_rank": 15,
+    "affine_orbit_dimension": 28
+  },
+  {
+    "trivector": "134 256 127",
+    "flattening_rank": 16,
+    "affine_orbit_dimension": 31
+  },
+  {
+    "trivector": "125 346 137 247",
+    "flattening_rank": 18,
+    "affine_orbit_dimension": 34
+  },
+  {
+    "trivector": "123 456 147 257 367",
+    "flattening_rank": 21,
+    "affine_orbit_dimension": 35
+  }
+]

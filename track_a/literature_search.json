@@ -1,0 +1,2594 @@
+{
+  "records": [
+    {
+      "doi": "10.1063/1.4880819",
+      "title": "Seniority zero pair coupled cluster doubles theory",
+      "authors": [
+        {
+          "given": "Tamar",
+          "family": "Stein",
+          "name": "Tamar Stein"
+        },
+        {
+          "given": "Thomas M.",
+          "family": "Henderson",
+          "name": "Thomas M. Henderson"
+        },
+        {
+          "given": "Gustavo E.",
+          "family": "Scuseria",
+          "name": "Gustavo E. Scuseria"
+        }
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "year": 2014,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2014,
+          6,
+          7
+        ],
+        "published-online": [
+          2014,
+          6,
+          6
+        ],
+        "published": [
+          2014,
+          6,
+          6
+        ],
+        "issued": [
+          2014,
+          6,
+          6
+        ]
+      },
+      "type": "journal-article",
+      "volume": "140",
+      "issue": "21",
+      "pages": "",
+      "article_number": "214113",
+      "issn": [
+        "0021-9606",
+        "1089-7690"
+      ],
+      "abstract": "Coupled cluster theory with single and double excitations accurately describes weak electron correlation but is known to fail in cases of strong static correlation. Fascinatingly, however, pair coupled cluster doubles (p-CCD), a simplified version of the theory limited to pair excitations that preserve the seniority of the reference determinant (i.e., the number of unpaired electrons), has mean field computational cost and is an excellent approximation to the full configuration interaction (FCI) of the paired space provided that the orbital basis defining the pairing scheme is adequately optimized. In previous work, we have shown that optimization of the pairing scheme in the seniority zero FCI leads to a very accurate description of static correlation. The same conclusion extends to p-CCD if the orbitals are optimized to make the p-CCD energy stationary. We here demonstrate these results with numerous examples. We also explore the contributions of different seniority sectors to the coupled cluster doubles (CCD) correlation energy using different orbital bases. We consider both Hartree-Fock and Brueckner orbitals, and the role of orbital localization. We show how one can pair the orbitals so that the role of the Brueckner orbitals at the CCD level is retained at the p-CCD level. Moreover, we explore ways of extending CCD to accurately describe strongly correlated systems.",
+      "source_url": "https://doi.org/10.1063/1.4880819",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1063/1.4880819",
+          "title": "Seniority zero pair coupled cluster doubles theory",
+          "authors": [
+            {
+              "given": "Tamar",
+              "family": "Stein",
+              "name": "Tamar Stein"
+            },
+            {
+              "given": "Thomas M.",
+              "family": "Henderson",
+              "name": "Thomas M. Henderson"
+            },
+            {
+              "given": "Gustavo E.",
+              "family": "Scuseria",
+              "name": "Gustavo E. Scuseria"
+            }
+          ],
+          "journal": "The Journal of Chemical Physics",
+          "year": 2014,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2014,
+              6,
+              7
+            ],
+            "published-online": [
+              2014,
+              6,
+              6
+            ],
+            "published": [
+              2014,
+              6,
+              6
+            ],
+            "issued": [
+              2014,
+              6,
+              6
+            ]
+          },
+          "type": "journal-article",
+          "volume": "140",
+          "issue": "21",
+          "pages": "",
+          "article_number": "214113",
+          "issn": [
+            "0021-9606",
+            "1089-7690"
+          ],
+          "abstract": "Coupled cluster theory with single and double excitations accurately describes weak electron correlation but is known to fail in cases of strong static correlation. Fascinatingly, however, pair coupled cluster doubles (p-CCD), a simplified version of the theory limited to pair excitations that preserve the seniority of the reference determinant (i.e., the number of unpaired electrons), has mean field computational cost and is an excellent approximation to the full configuration interaction (FCI) of the paired space provided that the orbital basis defining the pairing scheme is adequately optimized. In previous work, we have shown that optimization of the pairing scheme in the seniority zero FCI leads to a very accurate description of static correlation. The same conclusion extends to p-CCD if the orbitals are optimized to make the p-CCD energy stationary. We here demonstrate these results with numerous examples. We also explore the contributions of different seniority sectors to the coupled cluster doubles (CCD) correlation energy using different orbital bases. We consider both Hartree-Fock and Brueckner orbitals, and the role of orbital localization. We show how one can pair the orbitals so that the role of the Brueckner orbitals at the CCD level is retained at the p-CCD level. Moreover, we explore ways of extending CCD to accurately describe strongly correlated systems.",
+          "source_url": "https://doi.org/10.1063/1.4880819",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.89,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "pair",
+          "pairing"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.5556,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1016/s0009-2614(02)00042-8",
+      "title": "Application of the transcorrelated Hamiltonian to the linearized coupled cluster singles and doubles model",
+      "authors": [
+        {
+          "given": "Osamu",
+          "family": "Hino",
+          "name": "Osamu Hino"
+        },
+        {
+          "given": "Yoshitaka",
+          "family": "Tanimura",
+          "name": "Yoshitaka Tanimura"
+        },
+        {
+          "given": "Seiichiro",
+          "family": "Ten-no",
+          "name": "Seiichiro Ten-no"
+        }
+      ],
+      "journal": "Chemical Physics Letters",
+      "year": 2002,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2002,
+          2
+        ],
+        "published": [
+          2002,
+          2
+        ],
+        "issued": [
+          2002,
+          2
+        ]
+      },
+      "type": "journal-article",
+      "volume": "353",
+      "issue": "3-4",
+      "pages": "317-323",
+      "article_number": "",
+      "issn": [
+        "0009-2614"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/s0009-2614(02)00042-8",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": false,
+      "abstract_source": null,
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1016/s0009-2614(02)00042-8",
+          "title": "Application of the transcorrelated Hamiltonian to the linearized coupled cluster singles and doubles model",
+          "authors": [
+            {
+              "given": "Osamu",
+              "family": "Hino",
+              "name": "Osamu Hino"
+            },
+            {
+              "given": "Yoshitaka",
+              "family": "Tanimura",
+              "name": "Yoshitaka Tanimura"
+            },
+            {
+              "given": "Seiichiro",
+              "family": "Ten-no",
+              "name": "Seiichiro Ten-no"
+            }
+          ],
+          "journal": "Chemical Physics Letters",
+          "year": 2002,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2002,
+              2
+            ],
+            "published": [
+              2002,
+              2
+            ],
+            "issued": [
+              2002,
+              2
+            ]
+          },
+          "type": "journal-article",
+          "volume": "353",
+          "issue": "3-4",
+          "pages": "317-323",
+          "article_number": "",
+          "issn": [
+            "0009-2614"
+          ],
+          "abstract": "",
+          "source_url": "https://doi.org/10.1016/s0009-2614(02)00042-8",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": false,
+          "abstract_source": null,
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "hamiltonian"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1021/jp020255u",
+      "title": "Quadratic Coupled-Cluster Doubles: Implementation and Assessment of Perfect Pairing Optimized Geometries",
+      "authors": [
+        {
+          "given": "Edward F. C.",
+          "family": "Byrd",
+          "name": "Edward F. C. Byrd"
+        },
+        {
+          "given": "Troy",
+          "family": "Van Voorhis",
+          "name": "Troy Van Voorhis"
+        },
+        {
+          "given": "Martin",
+          "family": "Head-Gordon",
+          "name": "Martin Head-Gordon"
+        }
+      ],
+      "journal": "The Journal of Physical Chemistry B",
+      "year": 2002,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2002,
+          8,
+          1
+        ],
+        "published-online": [
+          2002,
+          7,
+          17
+        ],
+        "published": [
+          2002,
+          7,
+          17
+        ],
+        "issued": [
+          2002,
+          7,
+          17
+        ]
+      },
+      "type": "journal-article",
+      "volume": "106",
+      "issue": "33",
+      "pages": "8070-8077",
+      "article_number": "",
+      "issn": [
+        "1520-6106",
+        "1520-5207"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1021/jp020255u",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": false,
+      "abstract_source": null,
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1021/jp020255u",
+          "title": "Quadratic Coupled-Cluster Doubles: Implementation and Assessment of Perfect Pairing Optimized Geometries",
+          "authors": [
+            {
+              "given": "Edward F. C.",
+              "family": "Byrd",
+              "name": "Edward F. C. Byrd"
+            },
+            {
+              "given": "Troy",
+              "family": "Van Voorhis",
+              "name": "Troy Van Voorhis"
+            },
+            {
+              "given": "Martin",
+              "family": "Head-Gordon",
+              "name": "Martin Head-Gordon"
+            }
+          ],
+          "journal": "The Journal of Physical Chemistry B",
+          "year": 2002,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2002,
+              8,
+              1
+            ],
+            "published-online": [
+              2002,
+              7,
+              17
+            ],
+            "published": [
+              2002,
+              7,
+              17
+            ],
+            "issued": [
+              2002,
+              7,
+              17
+            ]
+          },
+          "type": "journal-article",
+          "volume": "106",
+          "issue": "33",
+          "pages": "8070-8077",
+          "article_number": "",
+          "issn": [
+            "1520-6106",
+            "1520-5207"
+          ],
+          "abstract": "",
+          "source_url": "https://doi.org/10.1021/jp020255u",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": false,
+          "abstract_source": null,
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "pairing"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1039/d2cp05171k",
+      "title": "A configuration interaction correction on top of pair coupled cluster doubles",
+      "authors": [
+        {
+          "given": "Artur",
+          "family": "Nowak",
+          "name": "Artur Nowak"
+        },
+        {
+          "given": "Katharina",
+          "family": "Boguslawski",
+          "name": "Katharina Boguslawski"
+        }
+      ],
+      "journal": "Physical Chemistry Chemical Physics",
+      "year": 2023,
+      "year_field": "published",
+      "date_fields": {
+        "published-online": [
+          2023
+        ],
+        "published": [
+          2023
+        ],
+        "issued": [
+          2023
+        ]
+      },
+      "type": "journal-article",
+      "volume": "25",
+      "issue": "10",
+      "pages": "7289-7301",
+      "article_number": "",
+      "issn": [
+        "1463-9076",
+        "1463-9084"
+      ],
+      "abstract": "The pair coupled cluster doubles (pCCD) method is extended by configuration interaction (CI) theory, including a Davidson correction.",
+      "source_url": "https://doi.org/10.1039/d2cp05171k",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1039/d2cp05171k",
+          "title": "A configuration interaction correction on top of pair coupled cluster doubles",
+          "authors": [
+            {
+              "given": "Artur",
+              "family": "Nowak",
+              "name": "Artur Nowak"
+            },
+            {
+              "given": "Katharina",
+              "family": "Boguslawski",
+              "name": "Katharina Boguslawski"
+            }
+          ],
+          "journal": "Physical Chemistry Chemical Physics",
+          "year": 2023,
+          "year_field": "published",
+          "date_fields": {
+            "published-online": [
+              2023
+            ],
+            "published": [
+              2023
+            ],
+            "issued": [
+              2023
+            ]
+          },
+          "type": "journal-article",
+          "volume": "25",
+          "issue": "10",
+          "pages": "7289-7301",
+          "article_number": "",
+          "issn": [
+            "1463-9076",
+            "1463-9084"
+          ],
+          "abstract": "The pair coupled cluster doubles (pCCD) method is extended by configuration interaction (CI) theory, including a Davidson correction.",
+          "source_url": "https://doi.org/10.1039/d2cp05171k",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "pair"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1039/d3cp02502k",
+      "title": "Static embedding with pair coupled cluster doubles based methods",
+      "authors": [
+        {
+          "given": "Rahul",
+          "family": "Chakraborty",
+          "name": "Rahul Chakraborty"
+        },
+        {
+          "given": "Katharina",
+          "family": "Boguslawski",
+          "name": "Katharina Boguslawski"
+        },
+        {
+          "given": "Paweł",
+          "family": "Tecmer",
+          "name": "Paweł Tecmer"
+        }
+      ],
+      "journal": "Physical Chemistry Chemical Physics",
+      "year": 2023,
+      "year_field": "published",
+      "date_fields": {
+        "published-online": [
+          2023
+        ],
+        "published": [
+          2023
+        ],
+        "issued": [
+          2023
+        ]
+      },
+      "type": "journal-article",
+      "volume": "25",
+      "issue": "37",
+      "pages": "25377-25388",
+      "article_number": "",
+      "issn": [
+        "1463-9076",
+        "1463-9084"
+      ],
+      "abstract": "An approximate treatment of environmental effects in pCCD-based methods from WFT-in-DFT.",
+      "source_url": "https://doi.org/10.1039/d3cp02502k",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1039/d3cp02502k",
+          "title": "Static embedding with pair coupled cluster doubles based methods",
+          "authors": [
+            {
+              "given": "Rahul",
+              "family": "Chakraborty",
+              "name": "Rahul Chakraborty"
+            },
+            {
+              "given": "Katharina",
+              "family": "Boguslawski",
+              "name": "Katharina Boguslawski"
+            },
+            {
+              "given": "Paweł",
+              "family": "Tecmer",
+              "name": "Paweł Tecmer"
+            }
+          ],
+          "journal": "Physical Chemistry Chemical Physics",
+          "year": 2023,
+          "year_field": "published",
+          "date_fields": {
+            "published-online": [
+              2023
+            ],
+            "published": [
+              2023
+            ],
+            "issued": [
+              2023
+            ]
+          },
+          "type": "journal-article",
+          "volume": "25",
+          "issue": "37",
+          "pages": "25377-25388",
+          "article_number": "",
+          "issn": [
+            "1463-9076",
+            "1463-9084"
+          ],
+          "abstract": "An approximate treatment of environmental effects in pCCD-based methods from WFT-in-DFT.",
+          "source_url": "https://doi.org/10.1039/d3cp02502k",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "pair"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1063/1.2795708",
+      "title": "Linear response coupled cluster singles and doubles approach with modified spectral resolution of the similarity transformed Hamiltonian",
+      "authors": [
+        {
+          "given": "Karol",
+          "family": "Kowalski",
+          "name": "Karol Kowalski"
+        },
+        {
+          "given": "Jeff R.",
+          "family": "Hammond",
+          "name": "Jeff R. Hammond"
+        },
+        {
+          "given": "Wibe A.",
+          "family": "de Jong",
+          "name": "Wibe A. de Jong"
+        }
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "year": 2007,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2007,
+          10,
+          28
+        ],
+        "published-online": [
+          2007,
+          10,
+          23
+        ],
+        "published": [
+          2007,
+          10,
+          23
+        ],
+        "issued": [
+          2007,
+          10,
+          23
+        ]
+      },
+      "type": "journal-article",
+      "volume": "127",
+      "issue": "16",
+      "pages": "",
+      "article_number": "164105",
+      "issn": [
+        "0021-9606",
+        "1089-7690"
+      ],
+      "abstract": "This paper discusses practical scheme for correcting the linear response coupled cluster with singles and doubles (CCSD) equations by shifting the poles corresponding to the equation-of-motion CCSD excitation energies by adding noniterative corrections due to triples. A simple criterion is derived for the excited states to be corrected in the spectral resolution of similarity transformed Hamiltonian on the CCSD level. Benchmark calculations were performed to compare the accuracies of static and dynamic polarizabilities obtained in this way with the CC3 and CCSDT counterparts.",
+      "source_url": "https://doi.org/10.1063/1.2795708",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1063/1.2795708",
+          "title": "Linear response coupled cluster singles and doubles approach with modified spectral resolution of the similarity transformed Hamiltonian",
+          "authors": [
+            {
+              "given": "Karol",
+              "family": "Kowalski",
+              "name": "Karol Kowalski"
+            },
+            {
+              "given": "Jeff R.",
+              "family": "Hammond",
+              "name": "Jeff R. Hammond"
+            },
+            {
+              "given": "Wibe A.",
+              "family": "de Jong",
+              "name": "Wibe A. de Jong"
+            }
+          ],
+          "journal": "The Journal of Chemical Physics",
+          "year": 2007,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2007,
+              10,
+              28
+            ],
+            "published-online": [
+              2007,
+              10,
+              23
+            ],
+            "published": [
+              2007,
+              10,
+              23
+            ],
+            "issued": [
+              2007,
+              10,
+              23
+            ]
+          },
+          "type": "journal-article",
+          "volume": "127",
+          "issue": "16",
+          "pages": "",
+          "article_number": "164105",
+          "issn": [
+            "0021-9606",
+            "1089-7690"
+          ],
+          "abstract": "This paper discusses practical scheme for correcting the linear response coupled cluster with singles and doubles (CCSD) equations by shifting the poles corresponding to the equation-of-motion CCSD excitation energies by adding noniterative corrections due to triples. A simple criterion is derived for the excited states to be corrected in the spectral resolution of similarity transformed Hamiltonian on the CCSD level. Benchmark calculations were performed to compare the accuracies of static and dynamic polarizabilities obtained in this way with the CC3 and CCSDT counterparts.",
+          "source_url": "https://doi.org/10.1063/1.2795708",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "hamiltonian"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1063/1.3173827",
+      "title": "Efficient and accurate approximations to the local coupled cluster singles doubles method using a truncated pair natural orbital basis",
+      "authors": [
+        {
+          "given": "Frank",
+          "family": "Neese",
+          "name": "Frank Neese"
+        },
+        {
+          "given": "Andreas",
+          "family": "Hansen",
+          "name": "Andreas Hansen"
+        },
+        {
+          "given": "Dimitrios G.",
+          "family": "Liakos",
+          "name": "Dimitrios G. Liakos"
+        }
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "year": 2009,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2009,
+          8,
+          14
+        ],
+        "published-online": [
+          2009,
+          8,
+          10
+        ],
+        "published": [
+          2009,
+          8,
+          10
+        ],
+        "issued": [
+          2009,
+          8,
+          10
+        ]
+      },
+      "type": "journal-article",
+      "volume": "131",
+      "issue": "6",
+      "pages": "",
+      "article_number": "064103",
+      "issn": [
+        "0021-9606",
+        "1089-7690"
+      ],
+      "abstract": "A production level implementation of the closed-shell local quadratic configuration interaction and coupled cluster methods with single and double excitations (QCISD and CCSD) based on the concept of pair natural orbitals [local pair natural orbital LPNO-QCISD and LPNO-CCSD) is reported, evaluated, and discussed. This work is an extension of the earlier developed LPNO coupled-electron pair approximation (LNPO-CEPA) method [F. Neese et al., Chem. Phys. 130, 114108 (2009)] and makes extended use of the resolution of the identity (RI) or density fitting (DF) approximation. Two variants of each method are compared. The less accurate approximations (LPNO2-QCISD/LPNO2-CCSD) still recover 98.7%–99.3% of the correlation energy in the given basis and have modest disk space requirements. The more accurate variants (LPNO1-QCISD/LPNO1-CCSD) typically recover 99.75%–99.95% of the correlation energy in the given basis but require the Coulomb and exchange operators with up to two-external indices to be stored on disk. Both variants have comparable computational efficiency. The convergence of the results with respect to the natural orbital truncation parameter (TCutPNO) has been studied. Extended numerical tests have been performed on absolute and relative correlation energies as function of basis set size and TCutPNO as well as on reaction energies, isomerization energies, and weak intermolecular interactions. The results indicate that the errors of the LPNO methods compared to the canonical QCISD and CCSD methods are below 1 kcal/mol with our default thresholds. Finally, some calculations on larger molecules are reported (ranging from 40–86 atoms) and it is shown that for medium sized molecules the total wall clock time required to complete the LPNO-CCSD calculations is only two to four times that of the preceding self-consistent field (SCF). Thus these methods are highly suitable for large-scale computational chemistry applications. Since there are only three thresholds involved that have been given conservative default values, the methods can be confidentially used in a “black-box” fashion in the same way as their canonical counterparts.",
+      "source_url": "https://doi.org/10.1063/1.3173827",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1063/1.3173827",
+          "title": "Efficient and accurate approximations to the local coupled cluster singles doubles method using a truncated pair natural orbital basis",
+          "authors": [
+            {
+              "given": "Frank",
+              "family": "Neese",
+              "name": "Frank Neese"
+            },
+            {
+              "given": "Andreas",
+              "family": "Hansen",
+              "name": "Andreas Hansen"
+            },
+            {
+              "given": "Dimitrios G.",
+              "family": "Liakos",
+              "name": "Dimitrios G. Liakos"
+            }
+          ],
+          "journal": "The Journal of Chemical Physics",
+          "year": 2009,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2009,
+              8,
+              14
+            ],
+            "published-online": [
+              2009,
+              8,
+              10
+            ],
+            "published": [
+              2009,
+              8,
+              10
+            ],
+            "issued": [
+              2009,
+              8,
+              10
+            ]
+          },
+          "type": "journal-article",
+          "volume": "131",
+          "issue": "6",
+          "pages": "",
+          "article_number": "064103",
+          "issn": [
+            "0021-9606",
+            "1089-7690"
+          ],
+          "abstract": "A production level implementation of the closed-shell local quadratic configuration interaction and coupled cluster methods with single and double excitations (QCISD and CCSD) based on the concept of pair natural orbitals [local pair natural orbital LPNO-QCISD and LPNO-CCSD) is reported, evaluated, and discussed. This work is an extension of the earlier developed LPNO coupled-electron pair approximation (LNPO-CEPA) method [F. Neese et al., Chem. Phys. 130, 114108 (2009)] and makes extended use of the resolution of the identity (RI) or density fitting (DF) approximation. Two variants of each method are compared. The less accurate approximations (LPNO2-QCISD/LPNO2-CCSD) still recover 98.7%–99.3% of the correlation energy in the given basis and have modest disk space requirements. The more accurate variants (LPNO1-QCISD/LPNO1-CCSD) typically recover 99.75%–99.95% of the correlation energy in the given basis but require the Coulomb and exchange operators with up to two-external indices to be stored on disk. Both variants have comparable computational efficiency. The convergence of the results with respect to the natural orbital truncation parameter (TCutPNO) has been studied. Extended numerical tests have been performed on absolute and relative correlation energies as function of basis set size and TCutPNO as well as on reaction energies, isomerization energies, and weak intermolecular interactions. The results indicate that the errors of the LPNO methods compared to the canonical QCISD and CCSD methods are below 1 kcal/mol with our default thresholds. Finally, some calculations on larger molecules are reported (ranging from 40–86 atoms) and it is shown that for medium sized molecules the total wall clock time required to complete the LPNO-CCSD calculations is only two to four times that of the preceding self-consistent field (SCF). Thus these methods are highly suitable for large-scale computational chemistry applications. Since there are only three thresholds involved that have been given conservative default values, the methods can be confidentially used in a “black-box” fashion in the same way as their canonical counterparts.",
+          "source_url": "https://doi.org/10.1063/1.3173827",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "pair"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1063/1.3483556",
+      "title": "A truncation hierarchy of coupled cluster models of strongly correlated systems based on perfect-pairing references: The singles+doubles models",
+      "authors": [
+        {
+          "given": "John A.",
+          "family": "Parkhill",
+          "name": "John A. Parkhill"
+        },
+        {
+          "given": "Martin",
+          "family": "Head-Gordon",
+          "name": "Martin Head-Gordon"
+        }
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "year": 2010,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2010,
+          9,
+          28
+        ],
+        "published-online": [
+          2010,
+          9,
+          23
+        ],
+        "published": [
+          2010,
+          9,
+          23
+        ],
+        "issued": [
+          2010,
+          9,
+          23
+        ]
+      },
+      "type": "journal-article",
+      "volume": "133",
+      "issue": "12",
+      "pages": "",
+      "article_number": "124102",
+      "issn": [
+        "0021-9606",
+        "1089-7690"
+      ],
+      "abstract": "Paired, active-space treatments of static correlation are augmented with additional amplitudes to produce a hierarchy of parsimonious and efficient cluster truncations that approximate the total energy. The number of parameters introduced in these models grow with system size in a tractable way: two powers larger than the static correlation model it is built upon: for instance cubic for the models built on perfect pairing, fourth order for a perfect quadruples (PQ) reference, and fifth order for the models built on perfect hextuples. These methods are called singles+doubles (SD) corrections to perfect pairing, PQ, perfect hextuples, and two variants are explored. An implementation of the SD methods is compared to benchmark results for F2 and H2O dissociation problems, the H4 and H8 model systems, and the insertion of beryllium into hydrogen. In the cases examined even the quartic number of parameters associated with PQSD is able to provide results which meaningfully improve on coupled-cluster singles doubles (CCSD) (which also has quartic amplitudes) and compete with existing multi-reference alternatives.",
+      "source_url": "https://doi.org/10.1063/1.3483556",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1063/1.3483556",
+          "title": "A truncation hierarchy of coupled cluster models of strongly correlated systems based on perfect-pairing references: The singles+doubles models",
+          "authors": [
+            {
+              "given": "John A.",
+              "family": "Parkhill",
+              "name": "John A. Parkhill"
+            },
+            {
+              "given": "Martin",
+              "family": "Head-Gordon",
+              "name": "Martin Head-Gordon"
+            }
+          ],
+          "journal": "The Journal of Chemical Physics",
+          "year": 2010,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2010,
+              9,
+              28
+            ],
+            "published-online": [
+              2010,
+              9,
+              23
+            ],
+            "published": [
+              2010,
+              9,
+              23
+            ],
+            "issued": [
+              2010,
+              9,
+              23
+            ]
+          },
+          "type": "journal-article",
+          "volume": "133",
+          "issue": "12",
+          "pages": "",
+          "article_number": "124102",
+          "issn": [
+            "0021-9606",
+            "1089-7690"
+          ],
+          "abstract": "Paired, active-space treatments of static correlation are augmented with additional amplitudes to produce a hierarchy of parsimonious and efficient cluster truncations that approximate the total energy. The number of parameters introduced in these models grow with system size in a tractable way: two powers larger than the static correlation model it is built upon: for instance cubic for the models built on perfect pairing, fourth order for a perfect quadruples (PQ) reference, and fifth order for the models built on perfect hextuples. These methods are called singles+doubles (SD) corrections to perfect pairing, PQ, perfect hextuples, and two variants are explored. An implementation of the SD methods is compared to benchmark results for F2 and H2O dissociation problems, the H4 and H8 model systems, and the insertion of beryllium into hydrogen. In the cases examined even the quartic number of parameters associated with PQSD is able to provide results which meaningfully improve on coupled-cluster singles doubles (CCSD) (which also has quartic amplitudes) and compete with existing multi-reference alternatives.",
+          "source_url": "https://doi.org/10.1063/1.3483556",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "pairing"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1063/1.476377",
+      "title": "Fock-space coupled-cluster method in the intermediate Hamiltonian formulation: Model with singles and doubles",
+      "authors": [
+        {
+          "given": "Leszek",
+          "family": "Meissner",
+          "name": "Leszek Meissner"
+        }
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "year": 1998,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          1998,
+          6,
+          8
+        ],
+        "published": [
+          1998,
+          6,
+          8
+        ],
+        "issued": [
+          1998,
+          6,
+          8
+        ]
+      },
+      "type": "journal-article",
+      "volume": "108",
+      "issue": "22",
+      "pages": "9227-9235",
+      "article_number": "",
+      "issn": [
+        "0021-9606",
+        "1089-7690"
+      ],
+      "abstract": "The intermediate Hamiltonian technique is applied to reformulate the Fock-space coupled-cluster (FSCC) method with singles and doubles. A version of FSCC designated to direct calculation of excitation energies is considered. The presented scheme offers several advantages over those used so far like simplification of the equations, smooth convergence, and the possibility of one-root calculation. Results of some illustrative numerical examples are also shown where comparison with other methods as well as with the full configuration interaction results is available.",
+      "source_url": "https://doi.org/10.1063/1.476377",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1063/1.476377",
+          "title": "Fock-space coupled-cluster method in the intermediate Hamiltonian formulation: Model with singles and doubles",
+          "authors": [
+            {
+              "given": "Leszek",
+              "family": "Meissner",
+              "name": "Leszek Meissner"
+            }
+          ],
+          "journal": "The Journal of Chemical Physics",
+          "year": 1998,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              1998,
+              6,
+              8
+            ],
+            "published": [
+              1998,
+              6,
+              8
+            ],
+            "issued": [
+              1998,
+              6,
+              8
+            ]
+          },
+          "type": "journal-article",
+          "volume": "108",
+          "issue": "22",
+          "pages": "9227-9235",
+          "article_number": "",
+          "issn": [
+            "0021-9606",
+            "1089-7690"
+          ],
+          "abstract": "The intermediate Hamiltonian technique is applied to reformulate the Fock-space coupled-cluster (FSCC) method with singles and doubles. A version of FSCC designated to direct calculation of excitation energies is considered. The presented scheme offers several advantages over those used so far like simplification of the equations, smooth convergence, and the possibility of one-root calculation. Results of some illustrative numerical examples are also shown where comparison with other methods as well as with the full configuration interaction results is available.",
+          "source_url": "https://doi.org/10.1063/1.476377",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "hamiltonian"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1063/1.4906607",
+      "title": "Synergy between pair coupled cluster doubles and pair density functional theory",
+      "authors": [
+        {
+          "given": "Alejandro J.",
+          "family": "Garza",
+          "name": "Alejandro J. Garza"
+        },
+        {
+          "given": "Ireneusz W.",
+          "family": "Bulik",
+          "name": "Ireneusz W. Bulik"
+        },
+        {
+          "given": "Thomas M.",
+          "family": "Henderson",
+          "name": "Thomas M. Henderson"
+        },
+        {
+          "given": "Gustavo E.",
+          "family": "Scuseria",
+          "name": "Gustavo E. Scuseria"
+        }
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "year": 2015,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2015,
+          1,
+          28
+        ],
+        "published-online": [
+          2015,
+          1,
+          27
+        ],
+        "published": [
+          2015,
+          1,
+          27
+        ],
+        "issued": [
+          2015,
+          1,
+          27
+        ]
+      },
+      "type": "journal-article",
+      "volume": "142",
+      "issue": "4",
+      "pages": "",
+      "article_number": "044109",
+      "issn": [
+        "0021-9606",
+        "1089-7690"
+      ],
+      "abstract": "Pair coupled cluster doubles (pCCD) has been recently studied as a method capable of accounting for static correlation with low polynomial cost. We present three combinations of pCCD with Kohn–Sham functionals of the density and on-top pair density (the probability of finding two electrons on top of each other) to add dynamic correlation to pCCD without double counting. With a negligible increase in computational cost, these pCCD+DFT blends greatly improve upon pCCD in the description of typical problems where static and dynamic correlations are both important. We argue that—as a black-box method with low scaling, size-extensivity, size-consistency, and a simple quasidiagonal two-particle density matrix—pCCD is an excellent match for pair density functionals in this type of fusion of multireference wavefunctions with DFT.",
+      "source_url": "https://doi.org/10.1063/1.4906607",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1063/1.4906607",
+          "title": "Synergy between pair coupled cluster doubles and pair density functional theory",
+          "authors": [
+            {
+              "given": "Alejandro J.",
+              "family": "Garza",
+              "name": "Alejandro J. Garza"
+            },
+            {
+              "given": "Ireneusz W.",
+              "family": "Bulik",
+              "name": "Ireneusz W. Bulik"
+            },
+            {
+              "given": "Thomas M.",
+              "family": "Henderson",
+              "name": "Thomas M. Henderson"
+            },
+            {
+              "given": "Gustavo E.",
+              "family": "Scuseria",
+              "name": "Gustavo E. Scuseria"
+            }
+          ],
+          "journal": "The Journal of Chemical Physics",
+          "year": 2015,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2015,
+              1,
+              28
+            ],
+            "published-online": [
+              2015,
+              1,
+              27
+            ],
+            "published": [
+              2015,
+              1,
+              27
+            ],
+            "issued": [
+              2015,
+              1,
+              27
+            ]
+          },
+          "type": "journal-article",
+          "volume": "142",
+          "issue": "4",
+          "pages": "",
+          "article_number": "044109",
+          "issn": [
+            "0021-9606",
+            "1089-7690"
+          ],
+          "abstract": "Pair coupled cluster doubles (pCCD) has been recently studied as a method capable of accounting for static correlation with low polynomial cost. We present three combinations of pCCD with Kohn–Sham functionals of the density and on-top pair density (the probability of finding two electrons on top of each other) to add dynamic correlation to pCCD without double counting. With a negligible increase in computational cost, these pCCD+DFT blends greatly improve upon pCCD in the description of typical problems where static and dynamic correlations are both important. We argue that—as a black-box method with low scaling, size-extensivity, size-consistency, and a simple quasidiagonal two-particle density matrix—pCCD is an excellent match for pair density functionals in this type of fusion of multireference wavefunctions with DFT.",
+          "source_url": "https://doi.org/10.1063/1.4906607",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "pair"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1063/1.4921986",
+      "title": "Pair extended coupled cluster doubles",
+      "authors": [
+        {
+          "given": "Thomas M.",
+          "family": "Henderson",
+          "name": "Thomas M. Henderson"
+        },
+        {
+          "given": "Ireneusz W.",
+          "family": "Bulik",
+          "name": "Ireneusz W. Bulik"
+        },
+        {
+          "given": "Gustavo E.",
+          "family": "Scuseria",
+          "name": "Gustavo E. Scuseria"
+        }
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "year": 2015,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2015,
+          6,
+          7
+        ],
+        "published-online": [
+          2015,
+          6,
+          5
+        ],
+        "published": [
+          2015,
+          6,
+          5
+        ],
+        "issued": [
+          2015,
+          6,
+          5
+        ]
+      },
+      "type": "journal-article",
+      "volume": "142",
+      "issue": "21",
+      "pages": "",
+      "article_number": "214116",
+      "issn": [
+        "0021-9606",
+        "1089-7690"
+      ],
+      "abstract": "The accurate and efficient description of strongly correlated systems remains an important challenge for computational methods. Doubly occupied configuration interaction (DOCI), in which all electrons are paired and no correlations which break these pairs are permitted, can in many cases provide an accurate account of strong correlations, albeit at combinatorial computational cost. Recently, there has been significant interest in a method we refer to as pair coupled cluster doubles (pCCD), a variant of coupled cluster doubles in which the electrons are paired. This is simply because pCCD provides energies nearly identical to those of DOCI, but at mean-field computational cost (disregarding the cost of the two-electron integral transformation). Here, we introduce the more complete pair extended coupled cluster doubles (pECCD) approach which, like pCCD, has mean-field cost and reproduces DOCI energetically. We show that unlike pCCD, pECCD also reproduces the DOCI wave function with high accuracy. Moreover, pECCD yields sensible albeit inexact results even for attractive interactions where pCCD breaks down.",
+      "source_url": "https://doi.org/10.1063/1.4921986",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1063/1.4921986",
+          "title": "Pair extended coupled cluster doubles",
+          "authors": [
+            {
+              "given": "Thomas M.",
+              "family": "Henderson",
+              "name": "Thomas M. Henderson"
+            },
+            {
+              "given": "Ireneusz W.",
+              "family": "Bulik",
+              "name": "Ireneusz W. Bulik"
+            },
+            {
+              "given": "Gustavo E.",
+              "family": "Scuseria",
+              "name": "Gustavo E. Scuseria"
+            }
+          ],
+          "journal": "The Journal of Chemical Physics",
+          "year": 2015,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2015,
+              6,
+              7
+            ],
+            "published-online": [
+              2015,
+              6,
+              5
+            ],
+            "published": [
+              2015,
+              6,
+              5
+            ],
+            "issued": [
+              2015,
+              6,
+              5
+            ]
+          },
+          "type": "journal-article",
+          "volume": "142",
+          "issue": "21",
+          "pages": "",
+          "article_number": "214116",
+          "issn": [
+            "0021-9606",
+            "1089-7690"
+          ],
+          "abstract": "The accurate and efficient description of strongly correlated systems remains an important challenge for computational methods. Doubly occupied configuration interaction (DOCI), in which all electrons are paired and no correlations which break these pairs are permitted, can in many cases provide an accurate account of strong correlations, albeit at combinatorial computational cost. Recently, there has been significant interest in a method we refer to as pair coupled cluster doubles (pCCD), a variant of coupled cluster doubles in which the electrons are paired. This is simply because pCCD provides energies nearly identical to those of DOCI, but at mean-field computational cost (disregarding the cost of the two-electron integral transformation). Here, we introduce the more complete pair extended coupled cluster doubles (pECCD) approach which, like pCCD, has mean-field cost and reproduces DOCI energetically. We show that unlike pCCD, pECCD also reproduces the DOCI wave function with high accuracy. Moreover, pECCD yields sensible albeit inexact results even for attractive interactions where pCCD breaks down.",
+          "source_url": "https://doi.org/10.1063/1.4921986",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "pair"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1063/5.0161368",
+      "title": "Excited states with pair coupled cluster doubles tailored coupled cluster theory",
+      "authors": [
+        {
+          "given": "Moneesha",
+          "family": "Ravi",
+          "name": "Moneesha Ravi"
+        },
+        {
+          "given": "Ajith",
+          "family": "Perera",
+          "name": "Ajith Perera"
+        },
+        {
+          "given": "Young Choon",
+          "family": "Park",
+          "name": "Young Choon Park"
+        },
+        {
+          "given": "Rodney J.",
+          "family": "Bartlett",
+          "name": "Rodney J. Bartlett"
+        }
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "year": 2023,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2023,
+          9,
+          7
+        ],
+        "published-online": [
+          2023,
+          9,
+          1
+        ],
+        "published": [
+          2023,
+          9,
+          1
+        ],
+        "issued": [
+          2023,
+          9,
+          1
+        ]
+      },
+      "type": "journal-article",
+      "volume": "159",
+      "issue": "9",
+      "pages": "",
+      "article_number": "094101",
+      "issn": [
+        "0021-9606",
+        "1089-7690"
+      ],
+      "abstract": "It is known that some non-dynamic effects of electron correlation can be included in coupled cluster theory using a tailoring technique that separates the effects of non-dynamic and dynamic correlations. Recently, the simple pCCD (pair coupled cluster doubles) wavefunction was shown to provide good results for some non-dynamic correlation problems, such as bond-breaking, in a spin-adapted way with no active space selection. In this paper, we report a study of excited states using “tailored coupled cluster singles and doubles,” to attempt to use pCCD as a kernel for more complete coupled-cluster singles and doubles (CCSD) results for excited states. Several excited states are explored from those primarily due to single excitations to those dominated by doubly excited states and from singlet–triplet splittings for some diradical states. For the first two situations, tailored pCCD-TCCSD offers no improvement over equation of motion-CCSD. However, when we explore the singlet–triplet gap of diradical molecules that are manifestly multi-reference, a pCCD kernel provides improved results, particularly with generalized valence bond orbitals.",
+      "source_url": "https://doi.org/10.1063/5.0161368",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1063/5.0161368",
+          "title": "Excited states with pair coupled cluster doubles tailored coupled cluster theory",
+          "authors": [
+            {
+              "given": "Moneesha",
+              "family": "Ravi",
+              "name": "Moneesha Ravi"
+            },
+            {
+              "given": "Ajith",
+              "family": "Perera",
+              "name": "Ajith Perera"
+            },
+            {
+              "given": "Young Choon",
+              "family": "Park",
+              "name": "Young Choon Park"
+            },
+            {
+              "given": "Rodney J.",
+              "family": "Bartlett",
+              "name": "Rodney J. Bartlett"
+            }
+          ],
+          "journal": "The Journal of Chemical Physics",
+          "year": 2023,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2023,
+              9,
+              7
+            ],
+            "published-online": [
+              2023,
+              9,
+              1
+            ],
+            "published": [
+              2023,
+              9,
+              1
+            ],
+            "issued": [
+              2023,
+              9,
+              1
+            ]
+          },
+          "type": "journal-article",
+          "volume": "159",
+          "issue": "9",
+          "pages": "",
+          "article_number": "094101",
+          "issn": [
+            "0021-9606",
+            "1089-7690"
+          ],
+          "abstract": "It is known that some non-dynamic effects of electron correlation can be included in coupled cluster theory using a tailoring technique that separates the effects of non-dynamic and dynamic correlations. Recently, the simple pCCD (pair coupled cluster doubles) wavefunction was shown to provide good results for some non-dynamic correlation problems, such as bond-breaking, in a spin-adapted way with no active space selection. In this paper, we report a study of excited states using “tailored coupled cluster singles and doubles,” to attempt to use pCCD as a kernel for more complete coupled-cluster singles and doubles (CCSD) results for excited states. Several excited states are explored from those primarily due to single excitations to those dominated by doubly excited states and from singlet–triplet splittings for some diradical states. For the first two situations, tailored pCCD-TCCSD offers no improvement over equation of motion-CCSD. However, when we explore the singlet–triplet gap of diradical molecules that are manifestly multi-reference, a pCCD kernel provides improved results, particularly with generalized valence bond orbitals.",
+          "source_url": "https://doi.org/10.1063/5.0161368",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "pair"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1063/5.0334952",
+      "title": "Analytic gradients and geometry optimization for orbital-optimized pair coupled cluster doubles",
+      "authors": [
+        {
+          "given": "Saman",
+          "family": "Behjou",
+          "name": "Saman Behjou"
+        },
+        {
+          "given": "Iulia Emilia",
+          "family": "Brumboiu",
+          "name": "Iulia Emilia Brumboiu"
+        },
+        {
+          "given": "Katharina",
+          "family": "Boguslawski",
+          "name": "Katharina Boguslawski"
+        }
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "year": 2026,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2026,
+          6,
+          21
+        ],
+        "published-online": [
+          2026,
+          6,
+          15
+        ],
+        "published": [
+          2026,
+          6,
+          15
+        ],
+        "issued": [
+          2026,
+          6,
+          15
+        ]
+      },
+      "type": "journal-article",
+      "volume": "164",
+      "issue": "23",
+      "pages": "",
+      "article_number": "234104",
+      "issn": [
+        "0021-9606",
+        "1089-7690"
+      ],
+      "abstract": "We introduce a reusable geometry-optimization engine in PyBEST for analytic, gradient-driven molecular structure optimization, with particular emphasis on orbital-optimized pair coupled-cluster doubles (OOpCCD/AP1roG). The engine interfaces PyBEST with the geomeTRIC optimizer, combining analytic electronic-structure gradients from PyBEST with the translation–rotation–internal coordinate (TRIC) framework, step control, and convergence machinery provided by geomeTRIC. Specificially, we present the first implementation of analytic OOpCCD nuclear gradients within a Lagrangian formalism. Our approach and implementation are generally applicable to any seniority-zero wavefunctions that feature orbital optimization and allow for the evaluation of response one- and two-particle reduced density matrices. Owing to the seniority-zero structure of pCCD and the orbital stationarity of the optimized reference, the resulting gradient equations are compact, minimizing the storage of the full two-particle reduced density matrix, and avoiding finite-difference differentiation of wavefunction parameters. Validation on representative closed-shell systems shows that the OOpCCD-based PyBEST–geomeTRIC workflow converges robustly and reproduces reference equilibrium geometries and energies within tight tolerances. Most importantly, OOpCCD produces structural parameters that deviate by ∼0.02 Å (0.01 Å) for bond lengths or less than 1° for bond angles from CCSD(F12c)(T*) (MP2) reference structures.",
+      "source_url": "https://doi.org/10.1063/5.0334952",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1063/5.0334952",
+          "title": "Analytic gradients and geometry optimization for orbital-optimized pair coupled cluster doubles",
+          "authors": [
+            {
+              "given": "Saman",
+              "family": "Behjou",
+              "name": "Saman Behjou"
+            },
+            {
+              "given": "Iulia Emilia",
+              "family": "Brumboiu",
+              "name": "Iulia Emilia Brumboiu"
+            },
+            {
+              "given": "Katharina",
+              "family": "Boguslawski",
+              "name": "Katharina Boguslawski"
+            }
+          ],
+          "journal": "The Journal of Chemical Physics",
+          "year": 2026,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2026,
+              6,
+              21
+            ],
+            "published-online": [
+              2026,
+              6,
+              15
+            ],
+            "published": [
+              2026,
+              6,
+              15
+            ],
+            "issued": [
+              2026,
+              6,
+              15
+            ]
+          },
+          "type": "journal-article",
+          "volume": "164",
+          "issue": "23",
+          "pages": "",
+          "article_number": "234104",
+          "issn": [
+            "0021-9606",
+            "1089-7690"
+          ],
+          "abstract": "We introduce a reusable geometry-optimization engine in PyBEST for analytic, gradient-driven molecular structure optimization, with particular emphasis on orbital-optimized pair coupled-cluster doubles (OOpCCD/AP1roG). The engine interfaces PyBEST with the geomeTRIC optimizer, combining analytic electronic-structure gradients from PyBEST with the translation–rotation–internal coordinate (TRIC) framework, step control, and convergence machinery provided by geomeTRIC. Specificially, we present the first implementation of analytic OOpCCD nuclear gradients within a Lagrangian formalism. Our approach and implementation are generally applicable to any seniority-zero wavefunctions that feature orbital optimization and allow for the evaluation of response one- and two-particle reduced density matrices. Owing to the seniority-zero structure of pCCD and the orbital stationarity of the optimized reference, the resulting gradient equations are compact, minimizing the storage of the full two-particle reduced density matrix, and avoiding finite-difference differentiation of wavefunction parameters. Validation on representative closed-shell systems shows that the OOpCCD-based PyBEST–geomeTRIC workflow converges robustly and reproduces reference equilibrium geometries and energies within tight tolerances. Most importantly, OOpCCD produces structural parameters that deviate by ∼0.02 Å (0.01 Å) for bond lengths or less than 1° for bond angles from CCSD(F12c)(T*) (MP2) reference structures.",
+          "source_url": "https://doi.org/10.1063/5.0334952",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles",
+          "pair"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1103/physrevc.99.044301",
+      "title": "Particle-number projected Bogoliubov-coupled-cluster theory: Application to the pairing Hamiltonian",
+      "authors": [
+        {
+          "given": "Y.",
+          "family": "Qiu",
+          "name": "Y. Qiu"
+        },
+        {
+          "given": "T. M.",
+          "family": "Henderson",
+          "name": "T. M. Henderson"
+        },
+        {
+          "given": "T.",
+          "family": "Duguet",
+          "name": "T. Duguet"
+        },
+        {
+          "given": "G. E.",
+          "family": "Scuseria",
+          "name": "G. E. Scuseria"
+        }
+      ],
+      "journal": "Physical Review C",
+      "year": 2019,
+      "year_field": "published",
+      "date_fields": {
+        "published-online": [
+          2019,
+          4,
+          1
+        ],
+        "published": [
+          2019,
+          4,
+          1
+        ],
+        "issued": [
+          2019,
+          4,
+          1
+        ]
+      },
+      "type": "journal-article",
+      "volume": "99",
+      "issue": "4",
+      "pages": "",
+      "article_number": "044301",
+      "issn": [
+        "2469-9985",
+        "2469-9993"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1103/physrevc.99.044301",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": false,
+      "abstract_source": null,
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1103/physrevc.99.044301",
+          "title": "Particle-number projected Bogoliubov-coupled-cluster theory: Application to the pairing Hamiltonian",
+          "authors": [
+            {
+              "given": "Y.",
+              "family": "Qiu",
+              "name": "Y. Qiu"
+            },
+            {
+              "given": "T. M.",
+              "family": "Henderson",
+              "name": "T. M. Henderson"
+            },
+            {
+              "given": "T.",
+              "family": "Duguet",
+              "name": "T. Duguet"
+            },
+            {
+              "given": "G. E.",
+              "family": "Scuseria",
+              "name": "G. E. Scuseria"
+            }
+          ],
+          "journal": "Physical Review C",
+          "year": 2019,
+          "year_field": "published",
+          "date_fields": {
+            "published-online": [
+              2019,
+              4,
+              1
+            ],
+            "published": [
+              2019,
+              4,
+              1
+            ],
+            "issued": [
+              2019,
+              4,
+              1
+            ]
+          },
+          "type": "journal-article",
+          "volume": "99",
+          "issue": "4",
+          "pages": "",
+          "article_number": "044301",
+          "issn": [
+            "2469-9985",
+            "2469-9993"
+          ],
+          "abstract": "",
+          "source_url": "https://doi.org/10.1103/physrevc.99.044301",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": false,
+          "abstract_source": null,
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 3.11,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "hamiltonian",
+          "pairing"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.4444,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1063/1.4716185",
+      "title": "Hybrid coupled cluster methods: Combining active space coupled cluster methods with coupled cluster singles, doubles, and perturbative triples",
+      "authors": [
+        {
+          "given": "Zhuangfei",
+          "family": "Kou",
+          "name": "Zhuangfei Kou"
+        },
+        {
+          "given": "Jun",
+          "family": "Shen",
+          "name": "Jun Shen"
+        },
+        {
+          "given": "Enhua",
+          "family": "Xu",
+          "name": "Enhua Xu"
+        },
+        {
+          "given": "Shuhua",
+          "family": "Li",
+          "name": "Shuhua Li"
+        }
+      ],
+      "journal": "The Journal of Chemical Physics",
+      "year": 2012,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2012,
+          5,
+          21
+        ],
+        "published-online": [
+          2012,
+          5,
+          16
+        ],
+        "published": [
+          2012,
+          5,
+          16
+        ],
+        "issued": [
+          2012,
+          5,
+          16
+        ]
+      },
+      "type": "journal-article",
+      "volume": "136",
+      "issue": "19",
+      "pages": "",
+      "article_number": "194105",
+      "issn": [
+        "0021-9606",
+        "1089-7690"
+      ],
+      "abstract": "Based on the coupled-cluster singles, doubles, and a hybrid treatment of triples (CCSD(T)-h) method developed by us [J. Shen, E. Xu, Z. Kou, and S. Li, J. Chem. Phys. 132, 114115 (2010)10.1063/1.3359851; J. Shen, E. Xu, Z. Kou, and S. Li, J. Chem. Phys. 133, 234106 (2010)10.1063/1.3518100; J. Shen, E. Xu, Z. Kou, and S. Li, J. Chem. Phys. 134, 044134 (2011)10.1063/1.3541250], we developed and implemented a new hybrid coupled cluster (CC) method, named CCSD(T)q-h, by combining CC singles and doubles, and active triples and quadruples (CCSDtq) with CCSD(T) to deal with the electronic structures of molecules with significant multireference character. These two hybrid CC methods can be solved with non-canonical and canonical MOs. With canonical MOs, the CCSD(T)-like equations in these two methods can be solved directly without iteration so that the storage of all triple excitation amplitudes can be avoided. A practical procedure to divide canonical MOs into active and inactive subsets is proposed. Numerical calculations demonstrated that CCSD(T)-h with canonical MOs can well reproduce the corresponding results obtained with non-canonical MOs. For three atom exchange reactions, we found that CCSD(T)-h can offer a significant improvement over the popular CCSD(T) method in describing the reaction barriers. For the bond-breaking processes in F2 and H2O, our calculations demonstrated that CCSD(T)q-h is a good approximation to CCSDTQ over the entire bond dissociation processes.",
+      "source_url": "https://doi.org/10.1063/1.4716185",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1063/1.4716185",
+          "title": "Hybrid coupled cluster methods: Combining active space coupled cluster methods with coupled cluster singles, doubles, and perturbative triples",
+          "authors": [
+            {
+              "given": "Zhuangfei",
+              "family": "Kou",
+              "name": "Zhuangfei Kou"
+            },
+            {
+              "given": "Jun",
+              "family": "Shen",
+              "name": "Jun Shen"
+            },
+            {
+              "given": "Enhua",
+              "family": "Xu",
+              "name": "Enhua Xu"
+            },
+            {
+              "given": "Shuhua",
+              "family": "Li",
+              "name": "Shuhua Li"
+            }
+          ],
+          "journal": "The Journal of Chemical Physics",
+          "year": 2012,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2012,
+              5,
+              21
+            ],
+            "published-online": [
+              2012,
+              5,
+              16
+            ],
+            "published": [
+              2012,
+              5,
+              16
+            ],
+            "issued": [
+              2012,
+              5,
+              16
+            ]
+          },
+          "type": "journal-article",
+          "volume": "136",
+          "issue": "19",
+          "pages": "",
+          "article_number": "194105",
+          "issn": [
+            "0021-9606",
+            "1089-7690"
+          ],
+          "abstract": "Based on the coupled-cluster singles, doubles, and a hybrid treatment of triples (CCSD(T)-h) method developed by us [J. Shen, E. Xu, Z. Kou, and S. Li, J. Chem. Phys. 132, 114115 (2010)10.1063/1.3359851; J. Shen, E. Xu, Z. Kou, and S. Li, J. Chem. Phys. 133, 234106 (2010)10.1063/1.3518100; J. Shen, E. Xu, Z. Kou, and S. Li, J. Chem. Phys. 134, 044134 (2011)10.1063/1.3541250], we developed and implemented a new hybrid coupled cluster (CC) method, named CCSD(T)q-h, by combining CC singles and doubles, and active triples and quadruples (CCSDtq) with CCSD(T) to deal with the electronic structures of molecules with significant multireference character. These two hybrid CC methods can be solved with non-canonical and canonical MOs. With canonical MOs, the CCSD(T)-like equations in these two methods can be solved directly without iteration so that the storage of all triple excitation amplitudes can be avoided. A practical procedure to divide canonical MOs into active and inactive subsets is proposed. Numerical calculations demonstrated that CCSD(T)-h with canonical MOs can well reproduce the corresponding results obtained with non-canonical MOs. For three atom exchange reactions, we found that CCSD(T)-h can offer a significant improvement over the popular CCSD(T) method in describing the reaction barriers. For the bond-breaking processes in F2 and H2O, our calculations demonstrated that CCSD(T)q-h is a good approximation to CCSDTQ over the entire bond dissociation processes.",
+          "source_url": "https://doi.org/10.1063/1.4716185",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 2.33,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "doubles"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.3333,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    },
+    {
+      "doi": "10.1142/s0218127401003115",
+      "title": "CLUSTER PERIODIC SOLUTIONS IN GLOBALLY COUPLED MAPS",
+      "authors": [
+        {
+          "given": "V. S.",
+          "family": "AFRAIMOVICH",
+          "name": "V. S. AFRAIMOVICH"
+        },
+        {
+          "given": "A. L.",
+          "family": "GELOVER-SANTIAGO",
+          "name": "A. L. GELOVER-SANTIAGO"
+        },
+        {
+          "given": "R.",
+          "family": "LIMA",
+          "name": "R. LIMA"
+        }
+      ],
+      "journal": "International Journal of Bifurcation and Chaos",
+      "year": 2001,
+      "year_field": "published-print",
+      "date_fields": {
+        "published-print": [
+          2001,
+          7
+        ],
+        "published-online": [
+          2011,
+          11,
+          20
+        ],
+        "published": [
+          2001,
+          7
+        ],
+        "issued": [
+          2001,
+          7
+        ]
+      },
+      "type": "journal-article",
+      "volume": "11",
+      "issue": "07",
+      "pages": "1929-1936",
+      "article_number": "",
+      "issn": [
+        "0218-1274",
+        "1793-6551"
+      ],
+      "abstract": "Globally coupled maps have been extensively studied in the last years. In a previous paper, we analyzed the phenomenon of synchronization for a family of globally coupled maps. In this paper we will study periodic cluster solutions. We rigorously prove the existence of period-two 2-cluster solutions in some regions of parameters and analytically and numerically describe their stability.",
+      "source_url": "https://doi.org/10.1142/s0218127401003115",
+      "update_to": [],
+      "retraction_relation": false,
+      "source": "Crossref",
+      "year_source": "Crossref",
+      "abstract_available": true,
+      "abstract_source": "Crossref",
+      "abstract_completeness": "not_independently_evaluated",
+      "evidence": {
+        "provider": "Crossref",
+        "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+        "http_status": 200,
+        "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+        "from_cache": false
+      },
+      "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation",
+      "discovery_sources": [
+        {
+          "doi": "10.1142/s0218127401003115",
+          "title": "CLUSTER PERIODIC SOLUTIONS IN GLOBALLY COUPLED MAPS",
+          "authors": [
+            {
+              "given": "V. S.",
+              "family": "AFRAIMOVICH",
+              "name": "V. S. AFRAIMOVICH"
+            },
+            {
+              "given": "A. L.",
+              "family": "GELOVER-SANTIAGO",
+              "name": "A. L. GELOVER-SANTIAGO"
+            },
+            {
+              "given": "R.",
+              "family": "LIMA",
+              "name": "R. LIMA"
+            }
+          ],
+          "journal": "International Journal of Bifurcation and Chaos",
+          "year": 2001,
+          "year_field": "published-print",
+          "date_fields": {
+            "published-print": [
+              2001,
+              7
+            ],
+            "published-online": [
+              2011,
+              11,
+              20
+            ],
+            "published": [
+              2001,
+              7
+            ],
+            "issued": [
+              2001,
+              7
+            ]
+          },
+          "type": "journal-article",
+          "volume": "11",
+          "issue": "07",
+          "pages": "1929-1936",
+          "article_number": "",
+          "issn": [
+            "0218-1274",
+            "1793-6551"
+          ],
+          "abstract": "Globally coupled maps have been extensively studied in the last years. In a previous paper, we analyzed the phenomenon of synchronization for a family of globally coupled maps. In this paper we will study periodic cluster solutions. We rigorously prove the existence of period-two 2-cluster solutions in some regions of parameters and analytically and numerically describe their stability.",
+          "source_url": "https://doi.org/10.1142/s0218127401003115",
+          "update_to": [],
+          "retraction_relation": false,
+          "source": "Crossref",
+          "year_source": "Crossref",
+          "abstract_available": true,
+          "abstract_source": "Crossref",
+          "abstract_completeness": "not_independently_evaluated",
+          "evidence": {
+            "provider": "Crossref",
+            "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+            "http_status": 200,
+            "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+            "from_cache": false
+          },
+          "discovery_query": "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+        }
+      ],
+      "relevance": {
+        "score": 2.33,
+        "label": "keyword_heuristic_not_scientific_review",
+        "matched_groups": [],
+        "matched_query_tokens": [
+          "cluster",
+          "coupled",
+          "solutions"
+        ],
+        "query_token_count": 9,
+        "query_term_coverage": 0.3333,
+        "literal_phrase_matches": [],
+        "scoring_mode": "query_term_coverage_and_phrase_match",
+        "queries": [
+          "multiple solutions pair coupled cluster doubles pairing hamiltonian bifurcation"
+        ],
+        "basis": "title and actually available public abstract",
+        "review_hint": "人工核对研究问题、计算方法和机制证据；关键词命中不证明科学结论正确。"
+      }
+    }
+  ],
+  "errors": [],
+  "queries": [
+    "multiple solutions pair coupled cluster doubles pairing Hamiltonian bifurcation"
+  ],
+  "raw_record_count": 16,
+  "unique_record_count": 16,
+  "request_trace": [
+    {
+      "provider": "Crossref",
+      "request_url": "https://api.crossref.org/works?filter=type%3Ajournal-article&query.bibliographic=multiple+solutions+pair+coupled+cluster+doubles+pairing+Hamiltonian+bifurcation&rows=16&select=DOI%2Ctitle%2Cauthor%2Ccontainer-title%2Ctype%2Cpublished%2Cpublished-print%2Cpublished-online%2Cissued%2Cabstract%2CURL%2Cvolume%2Cissue%2Cpage%2Carticle-number%2CISSN%2Cupdate-to%2Crelation",
+      "status": 200,
+      "http_status": 200,
+      "network_request": true,
+      "elapsed_seconds": 0.84,
+      "retrieved_at_utc": "2026-11-30T03:26:09.613896+00:00",
+      "from_cache": false,
+      "response_bytes": 35494
+    }
+  ],
+  "network_requests": 1,
+  "cache_hits": 0,
+  "generated_at_utc": "2026-11-30T03:26:09.624859+00:00",
+  "network_scope": "public scholarly metadata GET only"
+}

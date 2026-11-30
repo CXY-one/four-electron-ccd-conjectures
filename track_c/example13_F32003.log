@@ -1,0 +1,3 @@
+field=Prime field of characteristic 32003 toric=false elapsed_seconds=6.5251879 heads=132 by_degree=[2 => 106, 3 => 21, 4 => 5] squarefree=true
+field=Prime field of characteristic 32003 toric=true elapsed_seconds=0.444877 heads=132 by_degree=[2 => 106, 3 => 21, 4 => 5] squarefree=true
+initial_ideals_equal=true
