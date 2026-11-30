@@ -12,6 +12,6 @@ This project was carried out through an AI-driven research workflow with the fol
 
 - **GPT-6.2 Astra** (via OpenAI Codex) carried out the mathematical derivations, algebraic-geometry proofs, orbit/Cartan enumerations, Python/Julia certificate generation, Lean 4 formalization, and technical drafting.
 - **Gemini 4 Neon** handled problem selection and scoping, literature verification, independent mathematical/Lean auditing, and README/documentation editing.
-- **The human contributor** conceived the initial research idea, provided API tokens and compute, and coordinated the workflow across agents.
+- **The human contributor** (`CAOXIANYUE2020@gmail.com`) conceived the initial research idea, provided API tokens and compute, and coordinated the workflow across agents.
 
 The cited researchers supplied the prior conjectures, theories, and orbit tables. The repository explicitly distinguishes machine-checked finite certificates from the geometric steps justified in writing. No independent human peer review is claimed.

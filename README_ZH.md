@@ -77,8 +77,8 @@ $$Q(A, B) = \sum_{h=1}^{3} A_h \wedge B_h \in \Lambda^4 V.$$
 
 ## 四、目录导航与一键复现
 
-* `n12/`：十二轨道临界边界完整证明（[PROOF_ZH.md](n12/PROOF_ZH.md)）、八维全部秩层英文证明（[mixed/PROOF.md](n12/mixed/PROOF.md)）、94 个幂零轨道及正规性光滑点证书；
-* `track_b/`：十一轨道及 $4 \le n \le 11$、一般二次图（猜想 4.2）完整证明（[PROOF_ZH.md](track_b/PROOF_ZH.md)）；
+* `n12/`：十二轨道临界边界完整证明（[英文版 PROOF_EN.md](n12/PROOF_EN.md) · [中文版 PROOF_ZH.md](n12/PROOF_ZH.md)）、八维全部秩层英文证明（[mixed/PROOF.md](n12/mixed/PROOF.md)）、94 个幂零轨道及正规性光滑点证书；
+* `track_b/`：十一轨道及 $4 \le n \le 11$、一般二次图（猜想 4.2）完整证明（[英文版 PROOF_EN.md](track_b/PROOF_EN.md) · [中文版 PROOF_ZH.md](track_b/PROOF_ZH.md)）；
 * `docs/`：FGNP v2 三条猜想逐字 TeX 摘录与对称哈密顿量约化说明（[SOURCE_AUDIT.md](docs/SOURCE_AUDIT.md)）、完整参考文献（[REFERENCES.md](docs/REFERENCES.md)）；
 * `lean/`：自包含的 Lean 4.19.0 形式化工程（25 个源文件）；
 * `track_a/` 与 `track_c/`：伴随研究结果（见下文）。
@@ -106,5 +106,5 @@ python reproduce.py --only lean      # 仅编译 Lean 4 工程并运行 194 项�
 ## 六、参考文献、AI 辅助声明与许可证
 
 * 参考文献与原始代码链接：[docs/REFERENCES.md](docs/REFERENCES.md)
-* 第三方数据归属与 AI 辅助声明：[NOTICE.md](NOTICE.md)（**GPT-6.2 Astra** 完成了完整证明推导、证书生成与 Lean 4 形式化；**Gemini 4 Neon** 负责选题调查、文献核查与证明独立复核；人类仅负责提出想法、提供 API token 与协调工作；本项目尚未经过独立同行评议）
+* 第三方数据归属与 AI 辅助声明：[NOTICE.md](NOTICE.md)（联系邮箱：`CAOXIANYUE2020@gmail.com`；**GPT-6.2 Astra** 完成了完整证明推导、证书生成与 Lean 4 形式化；**Gemini 4 Neon** 负责选题调查、文献核查与证明独立复核；人类仅负责提出想法、提供 API token 与协调工作；本项目尚未经过独立同行评议）
 * 许可证：本项目原创证明、代码与 Lean 文件采用 [MIT License](LICENSE) 开源。

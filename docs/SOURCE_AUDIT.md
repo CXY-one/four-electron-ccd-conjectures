@@ -1,10 +1,14 @@
-# Source audit and the Hamiltonian parameter space
+# Source Audit and the Symmetric Hamiltonian Parameter Space
 
-The following transcriptions use the 19 November 2026 version of the FGNP preprint. English words, quantifiers and the two branches of the displayed formula follow the PDF. The mathematical typography is transcribed to TeX. The source PDF has SHA-256 `1f58179f2f354e9de96d5943331d8861dd8bef615a083839c21e7214345728b6`. FGNP is Fabian M. Faulstich, Vincenzo Galgano, Elke Neuhaus and Irem Portakal. [FGNP v2](https://arxiv.org/pdf/2602.16580v2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+The transcriptions below follow the 19 November 2026 version (v2) of the preprint by Fabian M. Faulstich, Vincenzo Galgano, Elke Neuhaus, and İrem Portakal (FGNP), *On the Coupled Cluster Doubles Truncation Variety of Four Electrons* ([arXiv:2602.16580v2](https://arxiv.org/pdf/2602.16580v2), CC BY 4.0; PDF SHA-256 `1f58179f2f354e9de96d5943331d8861dd8bef615a083839c21e7214345728b6`).
 
-The three original `conjecture` environments were also extracted directly from the authors’ v2 TeX archive (SHA-256 `2a1d4bd2a1fbf249c8be8187c02e98425806f7549441d2293450e1310159f5dc`). [Verbatim TeX source excerpt](FGNP_v2_conjectures.tex) · [Versioned source](https://arxiv.org/src/2602.16580v2)
+The three original `conjecture` environments were also extracted verbatim from the authors' v2 TeX source archive (SHA-256 `2a1d4bd2a1fbf249c8be8187c02e98425806f7549441d2293450e1310159f5dc`): [Verbatim TeX excerpt](FGNP_v2_conjectures.tex) · [Versioned arXiv source](https://arxiv.org/src/2602.16580v2).
 
-### Conjecture 2.8, p. 10
+---
+
+## 1. Verbatim Conjectures from FGNP v2
+
+### Conjecture 2.8 (p. 10)
 
 > **Conjecture 2.8.** The variety $V_P$ is a complete intersection with respect to the $P_J$ if and only if $n\leq12$. Equivalently, the truncation variety $V_{\{2\}}$ coincides with the naive homogenization of the affine truncation variety, i.e.
 >
@@ -12,9 +16,9 @@ The three original `conjecture` environments were also extracted directly from t
 >
 > if and only if $n\leq12$.
 
-FGNP 的 $P_J$ 是双激发振幅的齐次二次型；他们的 $Q_J=P_J-u y_J$ 是射影截断簇的方程。本项目用 $Q(A,B)$ 表示上述 $P_J$ 组成的**向量**。原文有两个“if and only if”。正向需要零纤维的正确余维及图在无穷远没有额外分支。反向是 FGNP 命题 2.7 配合命题 2.4。把一级、三级坐标还原时，把其线性消失方程加回理想。
+**Notation correspondence:** In FGNP's notation, $P_J$ are the homogeneous quadrics in the double-excitation amplitudes, and $Q_J = P_J - u y_J$ are the homogenized equations of the projective truncation variety. In our proof documents, $Q(A, B)$ denotes the vector of homogeneous quadrics $(P_J)$. Conjecture 2.8 is a biconditional: the forward direction ($n \le 12$) requires the exact codimension of the quadratic zero fiber together with the absence of extra components at infinity ($u = 0$); the reverse direction ($n \ge 13$) is established by FGNP Proposition 2.7 together with Proposition 2.4. Restoring the ambient coordinate space simply adds back the linear equations $\psi_I = 0$ for levels $1$ and $3$.
 
-### Conjecture 4.2, p. 18
+### Conjecture 4.2 (p. 18)
 
 > **Conjecture 4.2.** Consider the rational map $\gamma:\mathbb P^m\dashrightarrow\mathbb P^{m+s}$ such that
 >
@@ -24,9 +28,9 @@ FGNP 的 $P_J$ 是双激发振幅的齐次二次型；他们的 $Q_J=P_J-u y_J$ 
 >
 > $$\deg(\operatorname{graph}(\gamma))=\begin{cases}(m-s+2)2^s-1&\text{if }s<m,\\2^{m+1}-1&\text{if }s\geq m.\end{cases}$$
 
-这里的图次数是双射影次数的**未加权和**。在一般二次图定理中，限制到无穷远的二次型具有期望公共零集余维即可，包含原文的一般二次型。固定 CCD 二次型时，这个条件仍须另证。
+**Notation correspondence:** Here $\deg(\operatorname{graph}(\gamma))$ denotes the unweighted sum of the biprojective degrees $g_i$ ($0 \le i \le m$). Our general quadratic graph theorem ([track_b/PROOF_EN.md, §4](../track_b/PROOF_EN.md#4-all-projective-degrees-of-a-quadratic-graph-proof-of-fgnp-conjecture-42)) proves $g_i = 2^{\min(i,s)}$ whenever the restrictions $q_j(x) = \gamma_j(0, x)$ at infinity have a common zero locus of dimension at most $m - 1 - \min(m, s)$. This hypothesis holds for general quadrics (proving Conjecture 4.2 in full) and is separately proved for the fixed physical CCD quadrics at $4 \le n \le 12$.
 
-### Conjecture 4.3, p. 19
+### Conjecture 4.3 (p. 19)
 
 > **Conjecture 4.3.** For $d=4$ and $n\leq12$, the CC degree of the truncation variety $V_{\{2\}}$ is
 >
@@ -34,16 +38,20 @@ FGNP 的 $P_J$ 是双激发振幅的齐次二次型；他们的 $Q_J=P_J-u y_J$ 
 >
 > where $m=6\binom{n-4}{2}$ and $s=\binom{n-4}{4}$.
 
-物理的指标范围另有 $n\ge4$。一般二次图的两个分支在这里适用；对 $4\le n\le12$ 有 $s\le m$，等号时两个表达式相同。
+For physical four-electron systems ($n \ge 4$), every case $4 \le n \le 12$ satisfies $s \le m$ (both branches of Conjecture 4.2 agree when $s = m$).
 
-## Theorem 6.1 and symmetric Hamiltonians
+---
 
-Sverrisdóttir 的 v2 PDF 第 6 节在 (6.1) 前规定 “a generic symmetric matrix of size $2^n\times 2^n$”。第 22 页定理 6.1 对保留等级要求不存在长度大于一的 even partition over $\sigma$，并断言 CC degree 等于 (6.3) 截断指数图的总次数。纯 doubles 取 **Fock 等级** $\sigma=\{(2,2)\}$。两份以上 $(2,2)$ 之和无法成为 $(2,2)$，而任意允许项都保持粒子数，故定理的指数作用在四电子扇区。一般性指复对称矩阵参数空间中的 Zariski 一般点；该次数也适用于其一般实对称参数，但所计根在复数域。[Sverrisdóttir v2, §6, pp. 20–22](https://arxiv.org/pdf/2505.17276v2)
+## 2. Sverrisdóttir's Theorem 6.1 and Symmetric Hamiltonians
 
-在带符号 Slater 基中令 $U=U_0\oplus U_2$ 为参考与双激发坐标空间，$D=U_4$ 为四激发空间，$L=U\oplus D$。所有不保留的粒子数扇区以及本粒子数扇区中的奇数级都在 $L$ 的坐标补空间内。截断指数的态完全在 $L$ 中。定理 (6.1) 左端仅用 $U$ 的行，于是任何 Fock 对称矩阵 $H$ 的全部相关参数恰为
+In [arXiv:2505.17276v2](https://arxiv.org/pdf/2505.17276v2) (§6, pp. 20–22, preceding Eq. (6.1)), Sverrisdóttir specifies "a generic symmetric matrix of size $2^n \times 2^n$". Theorem 6.1 requires that no level in the retained level set $\sigma$ admits an even partition over $\sigma$ of length $> 1$, and concludes that the CC degree equals the unweighted sum of the projective degrees of the truncated exponential graph (6.3).
 
-$$A=H_{U,U}=A^{\mathsf T},\qquad B=H_{U,D},\qquad (H\psi)_U=A\psi_U+B\psi_D.$$
+For pure doubles, the Fock-space excitation level set is $\sigma = \{(2, 2)\}$. No sum of two or more copies of $(2, 2)$ equals $(2, 2)$, and every allowed excitation preserves particle number, so the truncated exponential acts entirely within the four-electron sector. Genericity refers to a Zariski-generic point in the space of complex symmetric matrices (which is Zariski-dense in real symmetric matrices as well, while roots are counted over $\mathbb{C}$ with multiplicity).
 
-这些块可独立任选。映射 $\mathrm{Sym}(\mathcal F)\to \mathrm{Sym}(U)\oplus\mathrm{Hom}(D,U)$ 为线性满射：令另一个交叉块等于 $B^{\mathsf T}$、其余自由块任取即得延拓。限制到四电子空间的全部对称矩阵、或限制到 $L$ 的全部对称矩阵，所得参数映射同样满射。符号基变换使用对角 $\pm1$ 同时共轭，对称性与此满射均保持。方程的系数环通过同一块空间分解，扩展参数只添加独立变量；其泛点的零维解代数经纯超越扩域后长度相同。图嵌入 Fock 或缩减后的坐标空间是目标中的线性闭嵌入，一般超平面限制后仍为一般超平面，射影次数逐项保持。由此将定理 6.1 严格应用到删去恒零坐标后的 CCD 方程。
+**Reduction to the even-excitation subspace.** In the signed Slater determinant basis of Fock space $\mathcal{F}$, write $U = U_0 \oplus U_2$ for the reference and double-excitation subspace, $D = U_4$ for the quadruple-excitation subspace, and $L = U \oplus D$. All other particle-number sectors and the odd excitation levels ($U_1, U_3$) lie in the coordinate complement of $L$. Since the truncated exponential state $\psi = e^{T_2}\Phi_0$ lies entirely in $L$ and the projected CC equations (6.1) only evaluate the rows in $U$, the only blocks of a symmetric Fock-space matrix $H$ entering the equations are
 
-真实分子二体积分、固定自旋或空间对称性进一步约束 $(A,B)$。上述满射论证针对任意对称矩阵，未断言这些物理子族对块参数空间占稠密像。各数为一般复解的代数计数，含重数。
+$$A = H_{U,U} = A^{\mathsf{T}}, \qquad B = H_{U,D}, \qquad (H\psi)_U = A \psi_U + B \psi_D.$$
+
+The linear projection $\operatorname{Sym}(\mathcal{F}) \to \operatorname{Sym}(U) \oplus \operatorname{Hom}(D, U)$ is **surjective**: any $(A, B)$ extends to a symmetric matrix on $\mathcal{F}$ by setting $H_{D,U} = B^{\mathsf{T}}$ and choosing all remaining blocks freely (the same surjectivity holds when $H$ is restricted to the four-electron sector or to $L$). Signed basis conventions conjugate $H$ by a diagonal $\pm 1$ matrix, preserving symmetry and surjectivity. Because extending from $(A, B)$ to all entries of $H$ merely adjoins independent transcendental parameters to the coefficient ring, the zero-dimensional solution algebra at the generic point has the exact same length. Finally, embedding $L \hookrightarrow \mathcal{F}$ is a linear closed embedding of projective target spaces, so general target hyperplanes restrict to general hyperplanes in $\mathbb{P}(L)$, preserving every projective degree $g_i$ identically. Hence Theorem 6.1 applies rigorously to the reduced CCD system with odd-excitation coordinates removed.
+
+*(Scope remark: Physical molecular two-electron integrals, spin adaptation, and point-group symmetries impose additional algebraic constraints on $(A, B)$. The block-surjectivity argument above applies to generic symmetric matrices and does not claim that physical molecular integral families dominate the parameter space $\operatorname{Sym}(U) \oplus \operatorname{Hom}(D, U)$.)*

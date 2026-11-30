@@ -2,7 +2,7 @@
 
 > **Complete resolution of Conjectures 2.8, 4.2, and 4.3 of Faulstich–Galgano–Neuhaus–Portakal ([arXiv:2602.16580v2](https://arxiv.org/abs/2602.16580v2), Nov 2026)**, combining complex algebraic geometry with **194 Lean 4.19.0 machine-checked certificates** (zero `sorry`, standard axioms only) and reproducible Python/Julia scripts.
 
-[中文总览 (`README_ZH.md`)](README_ZH.md) · [Proof for $n=12$ (`n12/PROOF_ZH.md`)](n12/PROOF_ZH.md) · [Rank Strata in $\Lambda^4\mathbb{C}^8$ (`n12/mixed/PROOF.md`)](n12/mixed/PROOF.md) · [Proof for $n \le 11$ & General Graphs (`track_b/PROOF_ZH.md`)](track_b/PROOF_ZH.md) · [Verbatim Source Audit (`docs/SOURCE_AUDIT.md`)](docs/SOURCE_AUDIT.md) · [Verification Summary (`verification/SUMMARY.md`)](verification/SUMMARY.md)
+[中文总览 (`README_ZH.md`)](README_ZH.md) · [Proof for $n=12$ (`n12/PROOF_EN.md`)](n12/PROOF_EN.md) · [Rank Strata in $\Lambda^4\mathbb{C}^8$ (`n12/mixed/PROOF.md`)](n12/mixed/PROOF.md) · [Proof for $n \le 11$ & General Graphs (`track_b/PROOF_EN.md`)](track_b/PROOF_EN.md) · [Verbatim Source Audit (`docs/SOURCE_AUDIT.md`)](docs/SOURCE_AUDIT.md) · [Verification Summary (`verification/SUMMARY.md`)](verification/SUMMARY.md)
 
 ---
 
@@ -85,10 +85,10 @@ See [verification/SUMMARY.md](verification/SUMMARY.md), [verification/axioms.txt
 │   ├── FGNP_v2_conjectures.tex    # Raw TeX excerpt from arXiv:2602.16580v2
 │   └── REFERENCES.md              # Full bibliography with arXiv / DOI / Zenodo links
 ├── track_b/                       # Main proof for 4 ≤ n ≤ 11 and general Conjecture 4.2
-│   ├── PROOF_ZH.md                # Full proof (Chinese)
+│   ├── PROOF_EN.md / PROOF_ZH.md  # Full proof (English & Chinese)
 │   └── flattenings.py, slices.jl  # Exact rank checks & finite-field F4 graph slices
 ├── n12/                           # Critical boundary n = 12 proof & certificates
-│   ├── PROOF_ZH.md                # Complete n = 12 CI, degree, and normality proof (Chinese)
+│   ├── PROOF_EN.md / PROOF_ZH.md  # Complete n = 12 CI, degree, and normality proof (EN & ZH)
 │   ├── mixed/PROOF.md             # Full English proof of dim X_r ≤ 3r across all strata
 │   ├── nilpotent/                 # All 94 Antonyan–Oeding nilpotent normal forms & FLINT checks
 │   └── hyperplane_point.{py,json} # Explicit integer smooth witness on Z_hyperplane (rank 35+35=70)
@@ -134,5 +134,5 @@ python reproduce.py --only python --extended  # Also run Track C Gr(3,10) degree
 ## 7. Attribution, AI Assistance, and License
 
 * **Bibliography & primary sources:** [docs/REFERENCES.md](docs/REFERENCES.md)
-* **Third-party attributions & AI assistance disclosure:** [NOTICE.md](NOTICE.md) — **GPT-6.2 Astra** completed the proofs, certificates, and Lean 4 formalization; **Gemini 4 Neon** handled problem selection, literature scoping, and proof auditing; the human contributor proposed the idea, supplied API tokens, and coordinated the workflow. Independent human peer review has not been performed.
+* **Third-party attributions & AI assistance disclosure:** [NOTICE.md](NOTICE.md) — Contact: `CAOXIANYUE2020@gmail.com`. **GPT-6.2 Astra** completed the proofs, certificates, and Lean 4 formalization; **Gemini 4 Neon** handled problem selection, literature scoping, and proof auditing; the human contributor proposed the idea, supplied API tokens, and coordinated the workflow. Independent human peer review has not been performed.
 * **License:** Original proofs, scripts, and Lean code are released under the [MIT License](LICENSE).
