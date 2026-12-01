@@ -6,10 +6,10 @@
 
 四电子、十一自旋轨道的 CCD 射影截断簇，在删去恒零的一级和三级坐标后，是 35 个二次超曲面的完全交。其维数为 126，射影次数为 $2^{35}=34\,359\,738\,368$。截断指数图的第 $i$ 个射影次数为 $2^{\min(i,35)}$，$0\leq i\leq126$。因此
 
-\[
-  \operatorname{CCdeg}_{4,11}(\{2\})=(126-35+2)2^{35}-1
+$$
+  \mathrm{CCdeg}_{4,11}(\lbrace 2\rbrace)=(126-35+2)2^{35}-1
     =3\,195\,455\,668\,223.
-\]
+$$
 
 Faulstich、Galgano、Neuhaus、Portakal 最新预印本的猜想 2.8 与 4.3 明确列出了这项结论，其例 4.1 报告 $n=8,9,10$；猜想 4.3 后的表在 $n=11$ 行列出了预测值，并将 CC degree 栏标为问号。2026 年 2 月 v1 摘要和 11 月 19 日 v2 摘要的论断强度有差别，阶段与优先权以 v2 原文为准。这里证明其 $n=11$ 行以及下面的猜想 4.2 的一般形式。独立出版还取决于去重与同行评议。 [FGNP v2](https://arxiv.org/html/2602.16580v2) · [v1](https://arxiv.org/html/2602.16580v1)
 
@@ -17,16 +17,16 @@ Faulstich、Galgano、Neuhaus、Portakal 最新预印本的猜想 2.8 与 4.3 �
 
 设 $O=\mathbb C^4$ 为占据空间，$V=\mathbb C^7$ 为虚轨道空间。按空穴数分级，以占据空间体积元把第 $r$ 级确定为 $\Lambda^r O^*\otimes\Lambda^r V$。双激发算符用张量
 
-\[
+$$
    U=\sum_{i<j}(o^i\wedge o^j)\otimes D_{ij},\qquad D_{ij}\in\Lambda^2 V
-\]
+$$
 
 表示。两个双激发的乘积在两侧各取外积。占据指标或虚轨道指标重复时，外积为零。将第二个占据对越过第一个虚轨道对产生 $(-1)^{2\cdot2}=1$。选定 $o^1\wedge o^2\wedge o^3\wedge o^4$ 为占据体积坐标，指数作用于参考态等于 $1+U+U^2/2$，因三个双激发需要六个互异占据指标。于是第四级的整个系数向量为
 
-\[
+$$
  Q=D_{12}\wedge D_{34}-D_{13}\wedge D_{24}+D_{14}\wedge D_{23}
      =\sum_{h=1}^3 A_h\wedge B_h.
-\]
+$$
 
 这里 $A=(D_{12},D_{13},D_{14})$，$B=(D_{34},-D_{24},D_{23})$。这个可逆线性换元保留维数和次数。投影到 $\Lambda^4V$ 的 35 个有序基方向得到 $Q_J$。故仿射截断图正是 $(A,B)\mapsto(1,A,B,Q(A,B))$。中间归一化的一级、三级坐标均为零。这个推导也说明各种基排序可能改变个别坐标符号，不会改变这里的理想。
 
@@ -34,11 +34,11 @@ Faulstich、Galgano、Neuhaus、Portakal 最新预印本的猜想 2.8 与 4.3 �
 
 令 $E=\Lambda^2 V$、$F=\Lambda^4 V$，维数分别为 $b=21,s=35$。对 $A\in E^3$ 定义 $L_A:E^3\to F$，$B\mapsto\sum_h A_h\wedge B_h$。对非零 $\alpha\in F^*$，令 $F_\alpha:E\to E^*$ 的双线性型为 $(u,v)\mapsto\alpha(u\wedge v)$，记其秩 $r$。引入闭关联集
 
-\[
-  Y=\{(A,[\alpha])\in E^3\times\mathbb P(F^*):F_\alpha A_1=F_\alpha A_2=F_\alpha A_3=0\}.
-\]
+$$
+  Y=\lbrace (A,[\alpha])\in E^3\times\mathbb P(F^*):F_\alpha A_1=F_\alpha A_2=F_\alpha A_3=0\rbrace.
+$$
 
-用一固定体积形式写 $\alpha(w)=\operatorname{vol}(\tau\wedge w)$，$\tau\in\Lambda^3V$。改变基后，体积因子仅改变非零标量，射影轨道相同。Djoković 的复数分类表 I 和图 1 中，支撑维数至多七的三向量是 I–X。若两个支撑在七维超平面中的三向量在八维空间等价，则该同构限制到二者的最小支撑，再延拓为这个七维空间的自同构。因此这张表给出 $\mathrm{GL}(7)$ 的全部代表。表内的八维轨道维数不用于下面计算。 [Djoković，1983，表 I、注 2 与图 1](https://doi.org/10.4153/CMB-1983-014-8)
+用一固定体积形式写 $\alpha(w)=\mathrm{vol}(\tau\wedge w)$，$\tau\in\Lambda^3V$。改变基后，体积因子仅改变非零标量，射影轨道相同。Djoković 的复数分类表 I 和图 1 中，支撑维数至多七的三向量是 I–X。若两个支撑在七维超平面中的三向量在八维空间等价，则该同构限制到二者的最小支撑，再延拓为这个七维空间的自同构。因此这张表给出 $\mathrm{GL}(7)$ 的全部代表。表内的八维轨道维数不用于下面计算。 [Djoković，1983，表 I、注 2 与图 1](https://doi.org/10.4153/CMB-1983-014-8)
 
 |轨道|代表，以 $ijk$ 表示 $e_i\wedge e_j\wedge e_k$|$r$|七维群的仿射轨道维数 $t$|
 |---|---|---:|---:|
@@ -52,19 +52,19 @@ Faulstich、Galgano、Neuhaus、Portakal 最新预印本的猜想 2.8 与 4.3 �
 |IX|125+346+137+247|18|34|
 |X|123+456+147+257+367|21|35|
 
-$r$ 可以通过 $21\times21$ 整数矩阵 $(\operatorname{vol}(\tau\wedge e_p\wedge e_q))_{p,q}$ 精确行化简得到，此处 $e_p,e_q$ 各是有序二指标外积基元素。$t$ 是 $35\times49$ 整数矩阵各列 $E_{ij}\tau$ 的秩，因为特征零下群作用的微分像就是轨道切空间。`flattenings.py` 直接构造两类整数矩阵并做有理数域精确行化简；这给出表的可重复计算证明。
+$r$ 可以通过 $21\times21$ 整数矩阵 $(\mathrm{vol}(\tau\wedge e_p\wedge e_q))_{p,q}$ 精确行化简得到，此处 $e_p,e_q$ 各是有序二指标外积基元素。$t$ 是 $35\times49$ 整数矩阵各列 $E_{ij}\tau$ 的秩，因为特征零下群作用的微分像就是轨道切空间。`flattenings.py` 直接构造两类整数矩阵并做有理数域精确行化简；这给出表的可重复计算证明。
 
 每个非零轨道对标量乘法封闭，射影维数为 $t-1$。在该轨道上，$Y$ 的纤维维数为 $3(b-r)$，所以
 
-\[
-  \dim Y=\max_{\tau\ne0}\{t-1+3(b-r)\}=57\le 3b-1.
-\]
+$$
+  \dim Y=\max_{\tau\ne0}\lbrace t-1+3(b-r)\rbrace=57\le 3b-1.
+$$
 
-对 $d\ge1$，设 $S_d=\{A:\operatorname{corank}L_A=d\}$，是局部闭秩层。$Y\to E^3$ 在 $S_d$ 上的纤维为 $\mathbb P(\ker L_A^*)\simeq\mathbb P^{d-1}$。由上式
+对 $d\ge1$，设 $S_d=\lbrace A:\mathrm{corank}L_A=d\rbrace$，是局部闭秩层。$Y\to E^3$ 在 $S_d$ 上的纤维为 $\mathbb P(\ker L_A^*)\simeq\mathbb P^{d-1}$。由上式
 
-\[
+$$
   \dim S_d\le 57-(d-1)=58-d.
-\]
+$$
 
 特别地 $S_0$ 非空且稠密。$Q^{-1}(0)$ 在 $S_0$ 上是秩 $3b-s=28$ 的向量丛，维数 $63+28=91$。在 $S_d$ 上的纤维是 $\ker L_A$，维数 $28+d$，所以所有 $d>0$ 层的总维数至多 86。由主理想定理，126 维仿射空间中 35 个方程的每个不可约分支维数至少 91。于是整个零纤维是 $S_0$ 上向量丛的闭包，余维 35。其齐次二次型在多项式环内构成正则序列，可用多项式环 Cohen–Macaulay 性或在齐次极大理想局部化的参数系定理。这个证明同时排除了临界层中的额外分支。
 
@@ -74,9 +74,9 @@ $r$ 可以通过 $21\times21$ 整数矩阵 $(\operatorname{vol}(\tau\wedge e_p\w
 
 ## 正规性与奇异点的余维
 
-同一维数估计还给出实际 CCD 几何的一个加强。仿射零纤维 $Z=Q^{-1}(0)$ 在满秩层 $S_0$ 上光滑：关于 $B$ 的偏导就是满射 $L_A$。上一节的分类表表明其余部分的维数至多 86，故 $\operatorname{Sing}(Z)$ 在 91 维零纤维中余维至少 5。$Z$ 是不可约完全交，在稠密开集约化，故其完全交坐标环是整环；它满足 Serre 条件 $S_2$，并由上述余维满足 $R_1$，因此正规。
+同一维数估计还给出实际 CCD 几何的一个加强。仿射零纤维 $Z=Q^{-1}(0)$ 在满秩层 $S_0$ 上光滑：关于 $B$ 的偏导就是满射 $L_A$。上一节的分类表表明其余部分的维数至多 86，故 $\mathrm{Sing}(Z)$ 在 91 维零纤维中余维至少 5。$Z$ 是不可约完全交，在稠密开集约化，故其完全交坐标环是整环；它满足 Serre 条件 $S_2$，并由上述余维满足 $R_1$，因此正规。
 
-射影截断簇在 $u\ne0$ 时光滑。在 $u=0$ 且 $A\in S_0$ 时，齐次方程 $Q_J(x)-uy_J$ 关于 $B$ 的 Jacobian 仍满秩 35，故这些点也光滑。余下的 $(A,B)$ 落在仿射维数至多 86 的集合；允许 $35$ 个 $y$ 坐标，再射影化降一维，得到奇异点集的射影维数至多 $86+35-1=120$。所以 $V_{\{2\}}$ 的奇异点在其 126 维总空间内余维至少 6。完全交满足 $S_2$，已证的正规局部环条件 $R_1$ 给出该射影簇正规。同样的估计应用于仿射锥（其顶点也包含在维数上界中），说明所给射影嵌入的齐次坐标环正规。以上给出余维下界，未将它声明为奇异集的精确维数。
+射影截断簇在 $u\ne0$ 时光滑。在 $u=0$ 且 $A\in S_0$ 时，齐次方程 $Q_J(x)-uy_J$ 关于 $B$ 的 Jacobian 仍满秩 35，故这些点也光滑。余下的 $(A,B)$ 落在仿射维数至多 86 的集合；允许 $35$ 个 $y$ 坐标，再射影化降一维，得到奇异点集的射影维数至多 $86+35-1=120$。所以 $V_{\lbrace 2\rbrace}$ 的奇异点在其 126 维总空间内余维至少 6。完全交满足 $S_2$，已证的正规局部环条件 $R_1$ 给出该射影簇正规。同样的估计应用于仿射锥（其顶点也包含在维数上界中），说明所给射影嵌入的齐次坐标环正规。以上给出余维下界，未将它声明为奇异集的精确维数。
 
 ## 二次截断指数图的全部射影次数
 
@@ -86,10 +86,10 @@ $r$ 可以通过 $21\times21$ 整数矩阵 $(\operatorname{vol}(\tau\wedge e_p\w
 
 记 $r=\min(i,s)$。目标超平面的二次项系数形成一个一般 $i\times s$ 矩阵，秩为 $r$。行化简后有 $i-r$ 个纯仿射一次方程；其系数独立一般，因为目标超平面的仿射一次项系数可独立任选。连同源空间的 $m-i$ 个切片方程，它们给出一般仿射 $r$ 平面 $L$。剩余 $r$ 个方程是一般线性组合的 $q_j|_L$ 加上仿射一次项。无穷远的方向空间 $\mathbb P^{r-1}$ 与所有 $q_j$ 的共同零点不交，由 $r\le c$ 及维数界可知。此方向空间上 $q_j$ 给出态射到 $\mathbb P^{s-1}$，像维数至多 $r-1$。若 $i\le s$，在该像上取 $r$ 个一般目标超平面，无公共点；若 $i>s$，剩余线性组合张成 $q_j$ 的全空间，亦无公共点。独立性来自先固定二次项矩阵后仿射切面的系数仍可任取。因此剩余 $r$ 个仿射方程齐次化后在 $\mathbb P^r$ 的无穷远无公共零点。射影正维簇必交无穷远超平面，故交集为零维。Bézout 以重数计给出 $2^r$。一般切片在图的光滑仿射部分横截，这里也可用 Bertini 定理。所有射影次数的未加权和为
 
-\[
+$$
    \sum_{i=0}^m 2^{\min(i,s)}=
    \begin{cases}(m-s+2)2^s-1,&s<m,\\2^{m+1}-1,&s\ge m.\end{cases}
-\]
+$$
 
 这里的 total degree 按 CC 文献指射影次数之和。Segre 嵌入下的普通次数一般带二项式权重。
 
@@ -109,7 +109,7 @@ $r$ 可以通过 $21\times21$ 整数矩阵 $(\operatorname{vol}(\tau\wedge e_p\w
 
 `../lean/OrbitRanks.lean` 已在 Lean 4.19.0 中验证表内全部 18 个有理数域矩阵秩，各声明的 `#print axioms` 只列出 `propext`、`Classical.choice`、`Quot.sound`。每个输入矩阵都从标准形的有序指标通过外积符号或 $E_{ij}$ 作用构造。`make_lean_ranks.py` 搜索分解 $T=CB$ 并给出有理矩阵 $I,J$。Lean 核逐项检验 $T=CB$、$IC=1$、$BJ=1$，利用 mathlib 的乘积秩界证明 `Matrix.rank T = r`。这些同一矩阵恒等式在扩域到复数时仍成立，故相应复秩相等。最终公理审计见[发布验证](../verification/SUMMARY.md)。其他形式化结论见工程总说明。
 
-`../lean/CCDIncidence.lean` 中的 `fixed_alpha_incidence` 从 `exponential` 的第四级坐标证明对一切 $B$ 的湮灭条件等价于每个 $A_h\in\ker F_\alpha$。`fixed_alpha_fiber_dimension` 证明这些三元组的线性空间维数是 $3(b-\operatorname{rank}F_\alpha)$。`original_linear_fiber` 与 `wedge_fiber_rank_nullity` 从相同原始坐标确定 $L_A$ 的线性矩阵以及它的核维数。模块的十项审计已记录在 `incidence_build.log`。
+`../lean/CCDIncidence.lean` 中的 `fixed_alpha_incidence` 从 `exponential` 的第四级坐标证明对一切 $B$ 的湮灭条件等价于每个 $A_h\in\ker F_\alpha$。`fixed_alpha_fiber_dimension` 证明这些三元组的线性空间维数是 $3(b-\mathrm{rank}F_\alpha)$。`original_linear_fiber` 与 `wedge_fiber_rank_nullity` 从相同原始坐标确定 $L_A$ 的线性矩阵以及它的核维数。模块的十项审计已记录在 `incidence_build.log`。
 
 书面部分使用经典轨道分类、秩层维数定理、主理想定理、完全交的 Cohen–Macaulay 性、Bézout、Bertini 和 CC 图次数定理。剩余形式化边界包括轨道分类的完备性与微分作用的轨道维数解释、关联集的总维数推断、正则序列和截断指数图的射影次数定理。有限域 F4 的抽样在上述书面证明中没有充当参数通用性证书。
 

@@ -1,8 +1,10 @@
 # All rank strata of four-vectors in eight dimensions
 
-Use $V=\mathbb C^8$, $E=\Lambda^2 V$, and $F_a(u,v)=\operatorname{vol}(a\wedge u\wedge v)$ for $a\in\Lambda^4 V$. Write $X_r=\{a:\operatorname{rank}F_a\le r\}$. Then
+Use $V=\mathbb C^8$, $E=\Lambda^2 V$, and $F_a(u,v)=\mathrm{vol}(a\wedge u\wedge v)$ for $a\in\Lambda^4 V$. Write $X_r=\lbrace a:\mathrm{rank}F_a\le r\rbrace$. Then
 
-$$\dim X_r\le 3r\quad (0\le r\le28),$$
+$$
+\dim X_r\le 3r\quad (0\le r\le28),
+$$
 
 with strict inequality for $1\le r\le28$ except possibly $r=14$. In that case $X_{14}$ has dimension 42 and a unique 42-dimensional component, the hyperplane-supported four-vectors. All dimensions here are affine dimensions of complete algebraic families, including moduli.
 
@@ -10,9 +12,11 @@ with strict inequality for $1\le r\le28$ except possibly $r=14$. In that case $X
 
 Antonyan §2.1, §2.2 and §3.1 identify the categorical quotient for the $\mathrm{SL}_8$ action with $\mathfrak c/W$ for a finite group $W$. A Cartan subspace $\mathfrak c$ is spanned by $p_i=e_{a_i b_i c_i d_i}+e_{h_i j_i k_i l_i}$. The sequences $a_i b_i c_i d_i h_i j_i k_i l_i$ are `12345678`, `13576824`, `15628437`, `16834752`, `18457263`, `14762385`, `17283546`. The order inside a blade matters for its sign. For $a=\sum\lambda_i p_i$, the matrices $F_{p_i}$ have a simultaneous integral eigenbasis $U$, $U^TU=4I_{28}$. The 28 eigenvalues of $2F_a$ in this basis are
 
-$$y_h+y_j\quad(1\le h<j\le8),\qquad y=G\lambda,$$
+$$
+y_h+y_j\quad(1\le h<j\le8),\qquad y=G\lambda,
+$$
 
-where $G$ has signs shown by rows below. $G^TG=8I_7$, $\mathbf 1^TG=0$, hence $y$ ranges over the entire trace-zero hyperplane. The script forms each $F_{p_i}$ from the wedge and verifies $2F_{p_i}U=U\operatorname{diag}(G_{hi}+G_{ji})$ in integer arithmetic. [Antonyan's classification, Oeding's translation and explicit normal forms](https://arxiv.org/abs/2205.09741) · [Certificate and generator](certify_mixed.py)
+where $G$ has signs shown by rows below. $G^TG=8I_7$, $\mathbf 1^TG=0$, hence $y$ ranges over the entire trace-zero hyperplane. The script forms each $F_{p_i}$ from the wedge and verifies $2F_{p_i}U=U\mathrm{diag}(G_{hi}+G_{ji})$ in integer arithmetic. [Antonyan's classification, Oeding's translation and explicit normal forms](https://arxiv.org/abs/2205.09741) · [Certificate and generator](certify_mixed.py)
 
 ```
 - - - - - - -
@@ -44,7 +48,7 @@ For $1\le r\le5$ both bounds are zero. For $r\ge24$ the ambient dimension is 70.
 
 ## Critical rank 14
 
-At a point $a$ with rank exactly $r$, the tangent space to the rank-$\le r$ symmetric-matrix scheme consists of those symmetric forms vanishing on $K\times K$ for $K=\ker F_a$. In a basis with an invertible leading $r$-block one obtains this by differentiating the equations for the lower Schur complement. Pullback under the linear map $a\mapsto F_a$ imposes on a tangent vector $v$ the necessary equations $\operatorname{vol}(v\wedge u\wedge w)=0$ for all $u,w\in K$. Via the perfect top exterior pairing, at least $\dim\operatorname{span}(K\wedge K)$ independent linear conditions result on $\Lambda^4V$. This is an upper bound on the tangent dimension even if the pulled-back determinantal scheme is nonreduced.
+At a point $a$ with rank exactly $r$, the tangent space to the rank-$\le r$ symmetric-matrix scheme consists of those symmetric forms vanishing on $K\times K$ for $K=\ker F_a$. In a basis with an invertible leading $r$-block one obtains this by differentiating the equations for the lower Schur complement. Pullback under the linear map $a\mapsto F_a$ imposes on a tangent vector $v$ the necessary equations $\mathrm{vol}(v\wedge u\wedge w)=0$ for all $u,w\in K$. Via the perfect top exterior pairing, at least $\dim\mathrm{span}(K\wedge K)$ independent linear conditions result on $\Lambda^4V$. This is an upper bound on the tangent dimension even if the pulled-back determinantal scheme is nonreduced.
 
 Suppose a component $C\subset X_{14}$ has dimension 43. Its intersection with $\mathcal N$ has dimension at least 42. The only nilpotent orbit of dimension at least 42 and rank at most 14 is #17; finite union and closedness of $C$ imply that $C$ contains that orbit (or use the connected group action preserving $C$). At its representative, $\dim K=14$. The exact certificate exhibits 28 products between integer vectors of $K$ whose $28\times28$ minor, on selected four-index exterior coordinates, has determinant $-1$. Hence $\dim T_a X_{14}\le70-28=42$, contradicting $\dim C=43$. Thus $\dim X_{14}\le42$.
 
